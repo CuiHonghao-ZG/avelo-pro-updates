@@ -1,11 +1,11 @@
 {
-  "version": "3.0.5",
-  "releasedAt": "2026-11-30T04:14:51.241Z",
-  "patchFileName": "Avelo-Pro-3.0.5.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.5.avelo-patch",
-  "sha256": "88341c1dcf79e59ba7836ff666701fbba4828f06f3265701459a4c380635cce4",
-  "archiveSha256": "b256e51105483d97cc83d7b23b82d6b0b791c3818717eadca1f2c20fa97f0194",
-  "signature": "WwH1fBwZ2p9-pJZVIb4pwBI8_lgQaMBt5pczLpCPnf8HR9aIF62uSY_rY3hincuG0y4gpI0P7KZIVTVFxibCCg",
+  "version": "3.0.6",
+  "releasedAt": "2026-11-30T04:22:58.871Z",
+  "patchFileName": "Avelo-Pro-3.0.6.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.6.avelo-patch",
+  "sha256": "e19af8f66b68815e578a838bb5d1ab23f081ba47e676d1f56f652196f1bb67fd",
+  "archiveSha256": "5c831464bcec74fc94828e61519dace5d3ae033567478d582f3ecae6965aa448",
+  "signature": "X0PgZpbtnf-PtVTho85Ew-DR9p5_hc90gx7Y0gziAKe4eAabxxoU52PkeI6Tfw_tZOIN5ODbknkucb1vZf7RBg",
   "fileCount": 178,
-  "notes": "1. 修复图片卡「调整像素」面板高度输入框右侧溢出与顶部尺寸文字残影问题\n2. 优化像素数值清空重输与点击自动全选体验\n3. 包含全部 107 张 WebP 封面与 120Hz 流畅度优化"
+  "notes": "1. 修复大图/视频预览左上角「返回」按钮被窗口拖拽区拦截不灵敏问题\n2. 修复大图/视频预览点击四周空白区域无法关闭返回问题\n3. 避让右上角系统窗口控制按钮防重叠"
 }
