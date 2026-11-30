@@ -1,11 +1,11 @@
 {
-  "version": "3.0.8",
-  "releasedAt": "2026-11-30T07:44:08.397Z",
-  "patchFileName": "Avelo-Pro-3.0.8.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.8.avelo-patch",
-  "sha256": "1bc990fec1b664c14124b6ee2559923fcf6ec5eb6cd9fdb223cea00bc29c7ab3",
-  "archiveSha256": "9369b4b1997ae17039a65834d1e65b21a2ad0d473f3210db1447ec434fb97ccb",
-  "signature": "jeHQBVmuaOglJWykULofSU6ObVqDMsVjS6TH4z7fgzEb_etodow9B4Y111ByLgptNYMlSwoYJJSoPxX2h8NpDQ",
-  "fileCount": 78,
-  "notes": "v3.0.8 交互与视觉体验全面打磨：项目封面对齐 TapNow 真实素材与最近点击图片优先逻辑、大图详情右键菜单（复制图片/打开文件位置）与底栏复制按钮、视频卡片参数弹窗切换与按钮防溢出修复、Agent 卡片与工作台机器人图标统一、工作流广场 4:3 大卡片升级、项目页右键拖拽框选与批量管理、选择风格弹窗防重叠与底栏三图标视觉对齐、画布堆叠真实图片置顶展示"
+  "version": "3.0.9",
+  "releasedAt": "2026-11-30T09:24:09.492Z",
+  "patchFileName": "Avelo-Pro-3.0.9.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.9.avelo-patch",
+  "sha256": "3837f87ec5373cf2ba6e102dc9d534bd7ea83c8a0a8829300d3bb5d3e2036212",
+  "archiveSha256": "f07dfc68867ef7115bf99dba174d015e7128a128a898c98efe5ae4d88621db88",
+  "signature": "WO2Mepm5h27V0_pIdD8pu2Ncp8UFJc3uh3j_14yv8Y82TTcBIiVbJDbR554ll8zUi8TIk38RH9rukj9kGQB_Dw",
+  "fileCount": 76,
+  "notes": "v3.0.9 品牌套件与产品套件独立重构与极简视觉统一：项目页升级下划线顶栏与 4 列两行字极简封面卡片、品牌行内支持悬停切换平台/独立站双渠道、产品弹窗支持搜索与品类筛选及型号去重、支持 .avelokit 密钥打包导入导出、修复画布底部工作流模板弹窗精准吸附"
 }
