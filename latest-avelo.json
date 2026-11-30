@@ -1,11 +1,11 @@
 {
-  "version": "3.0.15",
-  "releasedAt": "2026-11-30T11:41:16.601Z",
-  "patchFileName": "Avelo-Pro-3.0.15.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.15.avelo-patch",
-  "sha256": "c0b6041881ceeb0bc752406c12557c588e8b831327df5755feb8aaab2f6e8d17",
-  "archiveSha256": "d579ab533a5515ab62cc15a5461fe0706c9e020105d86fb8dbba494938890e70",
-  "signature": "y4w3UuePUir54_md1EN_edV1UW4XamRQ7O8srXNLrei9T3kiJaUJx209pp1y4wu2vCN9X2Y8FeevRxskHboYDw",
+  "version": "3.0.16",
+  "releasedAt": "2026-11-30T11:53:14.876Z",
+  "patchFileName": "Avelo-Pro-3.0.16.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.16.avelo-patch",
+  "sha256": "f51e4d794fb9100457ba81f26967168171817bd0f8a4052e680c3069751ca17b",
+  "archiveSha256": "3c680937eb39b05d965ab1847246953fce263556422a2fb10516efe715b0b85e",
+  "signature": "_CuJ2dCZy-sqrsW_iXLodZLXTIhauUBa94KhqWQ5ZM0uUOtkTZ8gO7-9d9zeY3W4VhuyXUeR-Zuw3XwfUgoACA",
   "fileCount": 75,
-  "notes": "修复生图黑屏隐患：大图 Base64 自动转存本地轻量 URL、封面超长数据自动缩略、热更新保留历史分包防懒加载崩溃，并新增全局渲染自愈保护边界"
+  "notes": "将图片/视频节点顶部更多与截帧菜单改为 Body Portal (z-9999) 顶层渲染，彻底消除被任何画布卡片遮挡的可能"
 }
