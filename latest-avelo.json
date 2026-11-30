@@ -1,11 +1,11 @@
 {
-  "version": "3.0.6",
-  "releasedAt": "2026-11-30T04:22:58.871Z",
-  "patchFileName": "Avelo-Pro-3.0.6.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.6.avelo-patch",
-  "sha256": "e19af8f66b68815e578a838bb5d1ab23f081ba47e676d1f56f652196f1bb67fd",
-  "archiveSha256": "5c831464bcec74fc94828e61519dace5d3ae033567478d582f3ecae6965aa448",
-  "signature": "X0PgZpbtnf-PtVTho85Ew-DR9p5_hc90gx7Y0gziAKe4eAabxxoU52PkeI6Tfw_tZOIN5ODbknkucb1vZf7RBg",
-  "fileCount": 178,
-  "notes": "1. 修复大图/视频预览左上角「返回」按钮被窗口拖拽区拦截不灵敏问题\n2. 修复大图/视频预览点击四周空白区域无法关闭返回问题\n3. 避让右上角系统窗口控制按钮防重叠"
+  "version": "3.0.7",
+  "releasedAt": "2026-11-30T06:04:15.083Z",
+  "patchFileName": "Avelo-Pro-3.0.7.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.7.avelo-patch",
+  "sha256": "3812cb739ed24599597ca85e79f089be7fdbd18427159e5931841ad377f91f7f",
+  "archiveSha256": "67cc507385dd048394d770e41ff14ebd31535b4e412b24943f19db5c04f7d7ce",
+  "signature": "PEHtBQ9608ophfMKTWjkEnih3nPctAHz-zElQZ5wTLcmPVdmnPxchZ28-ZqIFzycGTiCBKzd21AQ30Yy6ajLAg",
+  "fileCount": 179,
+  "notes": "1. 工作流页固定左侧栏、去除嵌套大卡片外框\n2. 首页与项目缩略图同步末张生图封面 + 毛玻璃空态\n3. 提示词卡片支持单击直接打字、修复高度与无箭头滑杆\n4. 生图/视频底部栏精简纯图标提示、去语音、4列等高风格库与模型热区优化\n5. 画圈给Agent保持右侧面板展开、灰色小地图、顶栏胶囊等高对齐\n6. 3D预演台精简剪刀「拆出」按钮并绑定专属快捷键 K\n7. 节点堆叠默认隐藏连线、Ctrl+G打组/Alt+G堆叠同步及关于页 Ah-QL 视觉研发出品更新"
 }
