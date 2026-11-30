@@ -1,11 +1,11 @@
 {
-  "version": "3.0.14",
-  "releasedAt": "2026-11-30T11:34:28.457Z",
-  "patchFileName": "Avelo-Pro-3.0.14.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.14.avelo-patch",
-  "sha256": "efee7392e85c7eec9c56cb83b03bf57210d00412e28e0208b78362dd7adc1db8",
-  "archiveSha256": "d24406eac5d7e0c343f05e15ee1d6a214e5703a0419023f10ef44caf1c0568a3",
-  "signature": "6w7M_1VsOz16bVn4MHnuYju-auUMl3DxP9lxdqoFzu6BE0IUYNuTq1Hb_uiKsMKl8AaOHyalscvgDhsRIFw-BA",
+  "version": "3.0.15",
+  "releasedAt": "2026-11-30T11:41:16.601Z",
+  "patchFileName": "Avelo-Pro-3.0.15.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.15.avelo-patch",
+  "sha256": "c0b6041881ceeb0bc752406c12557c588e8b831327df5755feb8aaab2f6e8d17",
+  "archiveSha256": "d579ab533a5515ab62cc15a5461fe0706c9e020105d86fb8dbba494938890e70",
+  "signature": "y4w3UuePUir54_md1EN_edV1UW4XamRQ7O8srXNLrei9T3kiJaUJx209pp1y4wu2vCN9X2Y8FeevRxskHboYDw",
   "fileCount": 75,
-  "notes": "修复图片与视频节点顶部更多/截帧下拉菜单被下方控制台卡片遮挡的问题，并优化快速切分子菜单悬停热区"
+  "notes": "修复生图黑屏隐患：大图 Base64 自动转存本地轻量 URL、封面超长数据自动缩略、热更新保留历史分包防懒加载崩溃，并新增全局渲染自愈保护边界"
 }
