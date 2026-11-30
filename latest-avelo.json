@@ -1,0 +1,11 @@
+{
+  "version": "3.0.3",
+  "releasedAt": "2026-11-30T02:52:35.734Z",
+  "patchFileName": "Avelo-Pro-3.0.3.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.3.avelo-patch",
+  "sha256": "ee9a06577f8e6dd66038787d512ccf1574ec95f3e4f7737e5fc9b5b255a198b4",
+  "archiveSha256": "1e148014d79d4839fa01e35f1e7b259e57f0d8ffda735c6d1ccf4043d5586bd4",
+  "signature": "RZtp5nW7onVuRqLt5NI7dKCqPPEtYCAn7v6a0OPMtSNZNd0TCNlYEvasweieSNrPQjqWszHN0TzPt-sd3RN8Cg",
+  "fileCount": 42,
+  "notes": "1. 新增 GitHub 云端热更新右上角弹窗推送与设置红点提醒\n2. 内置国内免代理多镜像自动竞速与一键秒升\n3. 同步画布节点与项目工作台最新体验优化"
+}

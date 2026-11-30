@@ -1,2 +1,5 @@
-# avelo-pro-updates
-Avelo PRO Signed Hot-Patch Release Channel (Binary Patches Only)
+# Avelo PRO Official Hot-Patch Channel
+
+Latest signed release: **v3.0.3**
+
+> Binary Ed25519-signed `.avelo-patch` delta bundles only. Verified client-side before activation.
