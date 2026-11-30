@@ -1,11 +1,11 @@
 {
-  "version": "3.0.3",
-  "releasedAt": "2026-11-30T02:52:35.734Z",
-  "patchFileName": "Avelo-Pro-3.0.3.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.3.avelo-patch",
-  "sha256": "ee9a06577f8e6dd66038787d512ccf1574ec95f3e4f7737e5fc9b5b255a198b4",
-  "archiveSha256": "1e148014d79d4839fa01e35f1e7b259e57f0d8ffda735c6d1ccf4043d5586bd4",
-  "signature": "RZtp5nW7onVuRqLt5NI7dKCqPPEtYCAn7v6a0OPMtSNZNd0TCNlYEvasweieSNrPQjqWszHN0TzPt-sd3RN8Cg",
-  "fileCount": 42,
-  "notes": "1. 新增 GitHub 云端热更新右上角弹窗推送与设置红点提醒\n2. 内置国内免代理多镜像自动竞速与一键秒升\n3. 同步画布节点与项目工作台最新体验优化"
+  "version": "3.0.4",
+  "releasedAt": "2026-11-30T04:05:48.057Z",
+  "patchFileName": "Avelo-Pro-3.0.4.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.4.avelo-patch",
+  "sha256": "dfb3506da47fad585d3b72fa0fb4a8c73af08c1bf5265c3f670974ec8e3527a8",
+  "archiveSha256": "00b230948048ae5e7b96cd7af00bece87d80d66916683940d3b06c042a8058ee",
+  "signature": "8O_ir_qkCVSm94_u4VEjIT44x8l3gwiWoaYRaSxPMmOnY3h8BssKI2IIH2okFtBFn6LHHxdd6sCKy5AycGhfDg",
+  "fileCount": 178,
+  "notes": "1. 全量内置 49 套广场作品与 37 套官方公共工作流模板（高画质 WebP 极速加载）\n2. 1:1 升级图片卡与视频卡全部子功能真机操作面板\n3. 首页、画布连线与本地存储深度流畅度优化，120Hz 拖拽缩放更跟手\n4. 新增云端新版本右上角弹窗与红点提醒"
 }
