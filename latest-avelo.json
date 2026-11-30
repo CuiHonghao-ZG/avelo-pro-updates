@@ -1,11 +1,11 @@
 {
-  "version": "3.0.16",
-  "releasedAt": "2026-11-30T11:53:14.876Z",
-  "patchFileName": "Avelo-Pro-3.0.16.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.16.avelo-patch",
-  "sha256": "f51e4d794fb9100457ba81f26967168171817bd0f8a4052e680c3069751ca17b",
-  "archiveSha256": "3c680937eb39b05d965ab1847246953fce263556422a2fb10516efe715b0b85e",
-  "signature": "_CuJ2dCZy-sqrsW_iXLodZLXTIhauUBa94KhqWQ5ZM0uUOtkTZ8gO7-9d9zeY3W4VhuyXUeR-Zuw3XwfUgoACA",
+  "version": "3.0.17",
+  "releasedAt": "2026-11-30T13:16:10.832Z",
+  "patchFileName": "Avelo-Pro-3.0.17.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.17.avelo-patch",
+  "sha256": "a4ae5a54d9b9c0d4abe0805ee22a62516b2029d86bce680ff12e2e34956b8377",
+  "archiveSha256": "ef7e2664ff071b7d0abff9719faf026c6f35c4d8ac6849618bbd675879849dcb",
+  "signature": "dcbGsx-u9d7wSiFfP73NnUXfgihgj9iKoKv3fIV8SkylA7jwCrXB22jRfehHvF-cfAhO_4bM-dVxx1oeNvfDDw",
   "fileCount": 75,
-  "notes": "将图片/视频节点顶部更多与截帧菜单改为 Body Portal (z-9999) 顶层渲染，彻底消除被任何画布卡片遮挡的可能"
+  "notes": "1. 修复连线中间 × 断开按钮被选中连线热区遮挡无响应的问题，并支持选中连线按 Delete/Backspace 删除\n2. 新增 C / X 剪刀断线快捷键与专属剪刀鼠标指针（支持单击连线或划线批量剪断）\n3. 新增幽灵运行态自动复位、生图超时熔断与转圈卡片「取消生成」按钮"
 }
