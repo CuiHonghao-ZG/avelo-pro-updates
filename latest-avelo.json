@@ -1,11 +1,11 @@
 {
-  "version": "3.0.9",
-  "releasedAt": "2026-11-30T09:24:09.492Z",
-  "patchFileName": "Avelo-Pro-3.0.9.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.9.avelo-patch",
-  "sha256": "3837f87ec5373cf2ba6e102dc9d534bd7ea83c8a0a8829300d3bb5d3e2036212",
-  "archiveSha256": "f07dfc68867ef7115bf99dba174d015e7128a128a898c98efe5ae4d88621db88",
-  "signature": "WO2Mepm5h27V0_pIdD8pu2Ncp8UFJc3uh3j_14yv8Y82TTcBIiVbJDbR554ll8zUi8TIk38RH9rukj9kGQB_Dw",
-  "fileCount": 76,
-  "notes": "v3.0.9 品牌套件与产品套件独立重构与极简视觉统一：项目页升级下划线顶栏与 4 列两行字极简封面卡片、品牌行内支持悬停切换平台/独立站双渠道、产品弹窗支持搜索与品类筛选及型号去重、支持 .avelokit 密钥打包导入导出、修复画布底部工作流模板弹窗精准吸附"
+  "version": "3.0.10",
+  "releasedAt": "2026-11-30T09:43:03.773Z",
+  "patchFileName": "Avelo-Pro-3.0.10.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.10.avelo-patch",
+  "sha256": "db1d3dc4b53102eecb69bafb201558dfa69a3e3be48410564cebe129062a5895",
+  "archiveSha256": "6a393d4dfcc4db6dc44bad00ce4649812d4edebcddfd9c1e7923dd687c9eb905",
+  "signature": "x2rzxb5TWub6k3Krb7RhUlSgPrgBadN_YtmsYtnGj54B_8z56-gV6lU3l2TV6ACpSI0xi1eiHftrvpksme0hBQ",
+  "fileCount": 75,
+  "notes": "v3.0.10 四大主视图版心与筛选层级完全统一：恢复我的项目顶部胶囊切换器层级、工作流页重构为统一页宽胶囊切换+下划线分类筛选+四列极简卡片与分页器"
 }
