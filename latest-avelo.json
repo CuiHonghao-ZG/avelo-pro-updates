@@ -1,11 +1,11 @@
 {
-  "version": "3.0.10",
-  "releasedAt": "2026-11-30T09:43:03.773Z",
-  "patchFileName": "Avelo-Pro-3.0.10.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.10.avelo-patch",
-  "sha256": "db1d3dc4b53102eecb69bafb201558dfa69a3e3be48410564cebe129062a5895",
-  "archiveSha256": "6a393d4dfcc4db6dc44bad00ce4649812d4edebcddfd9c1e7923dd687c9eb905",
-  "signature": "x2rzxb5TWub6k3Krb7RhUlSgPrgBadN_YtmsYtnGj54B_8z56-gV6lU3l2TV6ACpSI0xi1eiHftrvpksme0hBQ",
+  "version": "3.0.11",
+  "releasedAt": "2026-11-30T09:57:00.408Z",
+  "patchFileName": "Avelo-Pro-3.0.11.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.11.avelo-patch",
+  "sha256": "9f54ac6a3937fe5dfa9a99163572da08eeb959539fa6e8f26a90c2dbf605a40f",
+  "archiveSha256": "bddb8aed6c16fe360c16a1cbd116a0a410f68c356b8b831ed801be6c6d8f8aaf",
+  "signature": "AYcBVOEuxRQ5xoEXQRg8wZbUlGOykdjGn7SdduLLAiL3oloayP9WrWdVULnNjoMDpJ7ZpkC20EMOi4VxId3SBA",
   "fileCount": 75,
-  "notes": "v3.0.10 四大主视图版心与筛选层级完全统一：恢复我的项目顶部胶囊切换器层级、工作流页重构为统一页宽胶囊切换+下划线分类筛选+四列极简卡片与分页器"
+  "notes": "v3.0.11 300Hz 高刷丝滑度专项加速：消除工作流列表同步建图卡顿、主导航空闲预热与内存快照 0ms 切页、画布平移/拖拽期间自动挂起多层毛玻璃 GPU 采样开销、按钮触感物理曲线提速至 45ms–90ms"
 }
