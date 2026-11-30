@@ -1,11 +1,11 @@
 {
-  "version": "3.0.13",
-  "releasedAt": "2026-11-30T10:39:30.369Z",
-  "patchFileName": "Avelo-Pro-3.0.13.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.13.avelo-patch",
-  "sha256": "14b402a5e2b02fe434f5c45fbe8a11b67a5b919795ca364d6e08f624e267324b",
-  "archiveSha256": "3aa166c1e8e1b130faac6068e8401b2f9d606efb9b88e541975a3343102594e2",
-  "signature": "a43HP71010mG2W9H0d7kK_YUT-ncd5UrJS2Jg8QoC3-rTWTn3GFN5U6PveljZb0mmrifdbfxFCq5Cil3Um7-Cg",
+  "version": "3.0.14",
+  "releasedAt": "2026-11-30T11:34:28.457Z",
+  "patchFileName": "Avelo-Pro-3.0.14.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.14.avelo-patch",
+  "sha256": "efee7392e85c7eec9c56cb83b03bf57210d00412e28e0208b78362dd7adc1db8",
+  "archiveSha256": "d24406eac5d7e0c343f05e15ee1d6a214e5703a0419023f10ef44caf1c0568a3",
+  "signature": "6w7M_1VsOz16bVn4MHnuYju-auUMl3DxP9lxdqoFzu6BE0IUYNuTq1Hb_uiKsMKl8AaOHyalscvgDhsRIFw-BA",
   "fileCount": 75,
-  "notes": "v3.0.13 无损流畅度提速：修复堆叠节点(PileNode)级联重渲染、剥离3D节点与Three.js(850KB)按需懒加载、优化缩放与远景毛玻璃GPU帧预算"
+  "notes": "修复图片与视频节点顶部更多/截帧下拉菜单被下方控制台卡片遮挡的问题，并优化快速切分子菜单悬停热区"
 }
