@@ -1,11 +1,11 @@
 {
-  "version": "3.0.12",
-  "releasedAt": "2026-11-30T10:12:13.659Z",
-  "patchFileName": "Avelo-Pro-3.0.12.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.12.avelo-patch",
-  "sha256": "b8435ee1de06b660fec7991b844a96c2c030ab7022c47e950edebc51cad6567d",
-  "archiveSha256": "b16c04c774466ee84b7e1745d86fbe760d945703037a9ff434ce8eb38abe60fb",
-  "signature": "UsrgVI7OULH2nCwmw578ruyd07BRUQb2Dj55hddGranKzi995IWp-meb3S3_uPSt25MrOcgzkkWuA_MvpnlPAw",
+  "version": "3.0.13",
+  "releasedAt": "2026-11-30T10:39:30.369Z",
+  "patchFileName": "Avelo-Pro-3.0.13.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.13.avelo-patch",
+  "sha256": "14b402a5e2b02fe434f5c45fbe8a11b67a5b919795ca364d6e08f624e267324b",
+  "archiveSha256": "3aa166c1e8e1b130faac6068e8401b2f9d606efb9b88e541975a3343102594e2",
+  "signature": "a43HP71010mG2W9H0d7kK_YUT-ncd5UrJS2Jg8QoC3-rTWTn3GFN5U6PveljZb0mmrifdbfxFCq5Cil3Um7-Cg",
   "fileCount": 75,
-  "notes": "v3.0.12 细节精修更新：产品选择弹窗顶栏合并为「全部品类 ▾ + 搜索框」并自动置顶已选型号、右侧 AI 助手品牌/产品胶囊移至对话框外正上方保持输入栏极简、空画布四张快捷卡片悬停光晕对齐「与 Avelo 对话」流光配色"
+  "notes": "v3.0.13 无损流畅度提速：修复堆叠节点(PileNode)级联重渲染、剥离3D节点与Three.js(850KB)按需懒加载、优化缩放与远景毛玻璃GPU帧预算"
 }
