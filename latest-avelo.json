@@ -1,11 +1,11 @@
 {
-  "version": "3.0.4",
-  "releasedAt": "2026-11-30T04:05:48.057Z",
-  "patchFileName": "Avelo-Pro-3.0.4.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.4.avelo-patch",
-  "sha256": "dfb3506da47fad585d3b72fa0fb4a8c73af08c1bf5265c3f670974ec8e3527a8",
-  "archiveSha256": "00b230948048ae5e7b96cd7af00bece87d80d66916683940d3b06c042a8058ee",
-  "signature": "8O_ir_qkCVSm94_u4VEjIT44x8l3gwiWoaYRaSxPMmOnY3h8BssKI2IIH2okFtBFn6LHHxdd6sCKy5AycGhfDg",
+  "version": "3.0.5",
+  "releasedAt": "2026-11-30T04:14:51.241Z",
+  "patchFileName": "Avelo-Pro-3.0.5.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.5.avelo-patch",
+  "sha256": "88341c1dcf79e59ba7836ff666701fbba4828f06f3265701459a4c380635cce4",
+  "archiveSha256": "b256e51105483d97cc83d7b23b82d6b0b791c3818717eadca1f2c20fa97f0194",
+  "signature": "WwH1fBwZ2p9-pJZVIb4pwBI8_lgQaMBt5pczLpCPnf8HR9aIF62uSY_rY3hincuG0y4gpI0P7KZIVTVFxibCCg",
   "fileCount": 178,
-  "notes": "1. 全量内置 49 套广场作品与 37 套官方公共工作流模板（高画质 WebP 极速加载）\n2. 1:1 升级图片卡与视频卡全部子功能真机操作面板\n3. 首页、画布连线与本地存储深度流畅度优化，120Hz 拖拽缩放更跟手\n4. 新增云端新版本右上角弹窗与红点提醒"
+  "notes": "1. 修复图片卡「调整像素」面板高度输入框右侧溢出与顶部尺寸文字残影问题\n2. 优化像素数值清空重输与点击自动全选体验\n3. 包含全部 107 张 WebP 封面与 120Hz 流畅度优化"
 }
