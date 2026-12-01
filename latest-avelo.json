@@ -1,11 +1,11 @@
 {
-  "version": "3.0.26",
-  "releasedAt": "2026-12-01T03:37:14.505Z",
-  "patchFileName": "Avelo-Pro-3.0.26.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.26.avelo-patch",
-  "sha256": "441b777b870aa31d2f6168ab9b0fb18e510aa6af3b9043f656e09d8f0dea45b1",
-  "archiveSha256": "aa25a73600e1c3aa459c686254cf4d5ca563578fc0cf475e5cc2d850742ac049",
-  "signature": "9-GDEb3l9WhhxjrRHmBhV2B-XB4afI6rhcesBf7iA4kT8eGSBdFYmwEYQA4V_DHpCu3IGskcvF-Rm42iVKybCQ",
+  "version": "3.0.28",
+  "releasedAt": "2026-12-01T03:55:22.302Z",
+  "patchFileName": "Avelo-Pro-3.0.28.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.28.avelo-patch",
+  "sha256": "56cdf2caf9ab706661d6a3b7e4d5f4ddc3a21318264173181688e067821ce974",
+  "archiveSha256": "e91cacd4123c64f97cce6b4f7a4a15bdf596423e6adc68b18e825abd7d26ea8d",
+  "signature": "Jw12splKRDn_ssO-6hGhOcdg55yefLzfGev57V5kSh5_WknUP6eia5vWPLOXpnx1o3-34V-0TXAzhD5LD33kDA",
   "fileCount": 77,
-  "notes": "1. 全链路打通 Agent 四大素材槽位（文档支持 .docx/.doc/.pdf 正文提取与超长折叠，视频自动抽取 4 张全片等距关键帧，音频支持声学节奏切分与语音转写识别）；2. 生图与生视频双保险本地永久存储（自动落盘至本地 outputs 目录 + IndexedDB 备份，打开旧项目自动抢救渠道商临时链接）"
+  "notes": "支持图像与视频卡片生成参数循环记忆：新建卡片或点击待生成卡片自动延续上次模型、比例、清晰度、时长、条数等参数（严格不带入上次提示词与参考图），修改新参数后自动更新记忆往复循环"
 }
