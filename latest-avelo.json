@@ -1,11 +1,11 @@
 {
-  "version": "3.0.35",
-  "releasedAt": "2026-12-01T06:36:16.029Z",
-  "patchFileName": "Avelo-Pro-3.0.35.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.35.avelo-patch",
-  "sha256": "453a3473d58e86d823a94c229ee8cf224c9c01c916076c7fdeaa67dc44543c93",
-  "archiveSha256": "80c96fb6437e2dda62330f1d087b2335dd2415e0bbeace6ee69bbb82551b1f29",
-  "signature": "at-Fw8McFtcIWvlvC7KBGEWzo3RJ0tjeGBcyd35uT6H_6JX4AY3eGvfvtfVGRaSP16xuomnf1BwPEMeZy2qyBg",
-  "fileCount": 1064,
-  "notes": "修复放大专属模型污染全局粘性生图参数引发的 React #185 无限更新保护异常"
+  "version": "3.0.36",
+  "releasedAt": "2026-12-01T06:37:54.712Z",
+  "patchFileName": "Avelo-Pro-3.0.36.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.36.avelo-patch",
+  "sha256": "0f36754ec501f0b91730ad0bf7846dac70e0a6973c77d4f6638dd8d90fd29caf",
+  "archiveSha256": "c5386ae7c13dd68ca590c09563a65dfee04c843135fab394e4f555dae685b0e5",
+  "signature": "1kMQ1-8zGqhoCW_KvyECMQ8WBnfMXGTgfNOarSMcJLs1ryAJTIUiBaZdO7g06TTsaIHWvxGPRUh90s3qfYEYBw",
+  "fileCount": 76,
+  "notes": "1. 修复乔楚 SD特价 (Seedance 2.0/2.5) 挂载本地参考图报 400 的问题（自动转公网直链并清洗嵌套报错文案）；2. 移除乔楚后台未配置价格的 官方H3(特价) 避免误选报错；3. 新增「第二中转站并发通道」，支持同时填写乔楚与 xy.poloapi.com 两个 Key 免切换并存生效"
 }
