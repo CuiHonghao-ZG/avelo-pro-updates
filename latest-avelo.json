@@ -1,11 +1,11 @@
 {
-  "version": "3.0.23",
-  "releasedAt": "2026-12-01T02:35:32.116Z",
-  "patchFileName": "Avelo-Pro-3.0.23.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.23.avelo-patch",
-  "sha256": "22957ef6e0dc9e04dec660c7708a929b73776aa10ab7b0845d7447c33977778b",
-  "archiveSha256": "142d7dff0c28a411649e0745703e0ddb789987e15dc960eb864b157c55fbcd94",
-  "signature": "sKLic2BJoEDCDPggGd0PLt0x1Z1Hy-5K3-CgaCO3k61hjV9yryfG_PXrEBAMnJlOFTwH9T8kBN5MLbTkGA2qCw",
+  "version": "3.0.24",
+  "releasedAt": "2026-12-01T02:57:42.643Z",
+  "patchFileName": "Avelo-Pro-3.0.24.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.24.avelo-patch",
+  "sha256": "05ccb5358157055d5b01f16dbe11b9e17ecbe124718b571fd63cd643c4366d33",
+  "archiveSha256": "d9c5249956dbc969ed020c3bcf218397b4ccaa89d11524460e8f1ce94fd519d4",
+  "signature": "0Wx1s568zFhZpiNoxj-mlWzX3N56orj88HhUby65yBV2hkc5iLPmX2YCAaXoJ-bA3fVGnhb7jvFLFibVfKQqAg",
   "fileCount": 76,
-  "notes": "优化 Agent 节点顶部栏：移除卸载 × 按钮，左侧 Skill 按钮改为纯图标展示并消除右侧拆出胶囊重叠"
+  "notes": "修复视频拖入画布无法预览：拖入/上传视频直接生成原生视频播放卡片（含跨重启持久化、截帧/分镜拆解），并同步支持历史文件节点内嵌视频与音频预览"
 }
