@@ -1,11 +1,11 @@
 {
-  "version": "3.0.30",
-  "releasedAt": "2026-12-01T04:09:55.047Z",
-  "patchFileName": "Avelo-Pro-3.0.30.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.30.avelo-patch",
-  "sha256": "91a31fbc55815efec85535950a545595764bcf2055a516d8669ef417ba4bfca4",
-  "archiveSha256": "4ce03a7cd1f6d0d201ea7cd72fb0a088a02a13a2c3a7401d1377ce23ef27366d",
-  "signature": "4F04x8-rwKowHjNzes0XW297h3Ajff2ZGSPX_mldXxhl3CotXznJ7zJYMRlcOdYj0zUJ1n8NyXjQeViyR9lFAA",
-  "fileCount": 1065,
-  "notes": "新增单实例互斥锁防止多开冲突导致本地项目库暂时锁死为空，自动唤醒已有主窗口；保留乔楚视频轮询与 /content 鉴权自愈"
+  "version": "3.0.31",
+  "releasedAt": "2026-12-01T04:28:00.583Z",
+  "patchFileName": "Avelo-Pro-3.0.31.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.31.avelo-patch",
+  "sha256": "78b7a9383ecc3e9ce9c6bae51e3ed3b3a77af0fe283e7e70c547a3d986ceafa5",
+  "archiveSha256": "0b7004982d3973bf05cc9613e4769899a57d3c97447a456a9bd1c0bae8ccb313",
+  "signature": "2B4Jpka7M6ewKvNCG6jU0cLzDlGTWsu6aJHJSh039jpVj60UMYvOz4EWY1VrnLZIOrCMWiy-2pYLmhKDgNznDw",
+  "fileCount": 77,
+  "notes": "新增乔楚同款高清放大节点与快捷入口（版本1/2、2x/4x、0~8原图统一性滑块、无损直传、Avelo极简暗色风格）"
 }
