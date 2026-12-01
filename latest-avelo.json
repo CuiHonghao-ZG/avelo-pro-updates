@@ -1,11 +1,11 @@
 {
-  "version": "3.0.29",
-  "releasedAt": "2026-12-01T03:57:55.591Z",
-  "patchFileName": "Avelo-Pro-3.0.29.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.29.avelo-patch",
-  "sha256": "ae06093e015a7eb0258e4fdd2655558471298d65a43790032c3b6f9d7d98f68a",
-  "archiveSha256": "2c0d142a829ae4804da27c13ba25903e6673b58e4c751aa23bd3a25e61567c01",
-  "signature": "BagRkrzXlvFLgtzZ1R1v_vBQR1501xS82YMDWruf9rN8ZG9RnGmswQ-yyUQ6Qf6CTY5L9ODHMp62V4ErP2BPBg",
+  "version": "3.0.30",
+  "releasedAt": "2026-12-01T04:09:55.047Z",
+  "patchFileName": "Avelo-Pro-3.0.30.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.30.avelo-patch",
+  "sha256": "91a31fbc55815efec85535950a545595764bcf2055a516d8669ef417ba4bfca4",
+  "archiveSha256": "4ce03a7cd1f6d0d201ea7cd72fb0a088a02a13a2c3a7401d1377ce23ef27366d",
+  "signature": "4F04x8-rwKowHjNzes0XW297h3Ajff2ZGSPX_mldXxhl3CotXznJ7zJYMRlcOdYj0zUJ1n8NyXjQeViyR9lFAA",
   "fileCount": 1065,
-  "notes": "修复乔楚视频生成提前结束黑屏问题（正确轮询任务并带鉴权下载 /content 二进制流落盘）、自动找回已扣费黑屏视频节点、校准 SD 特价按秒计价与 H3 档位兜底"
+  "notes": "新增单实例互斥锁防止多开冲突导致本地项目库暂时锁死为空，自动唤醒已有主窗口；保留乔楚视频轮询与 /content 鉴权自愈"
 }
