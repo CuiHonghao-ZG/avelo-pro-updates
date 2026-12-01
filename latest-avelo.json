@@ -1,11 +1,11 @@
 {
-  "version": "3.0.31",
-  "releasedAt": "2026-12-01T04:28:00.583Z",
-  "patchFileName": "Avelo-Pro-3.0.31.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.31.avelo-patch",
-  "sha256": "78b7a9383ecc3e9ce9c6bae51e3ed3b3a77af0fe283e7e70c547a3d986ceafa5",
-  "archiveSha256": "0b7004982d3973bf05cc9613e4769899a57d3c97447a456a9bd1c0bae8ccb313",
-  "signature": "2B4Jpka7M6ewKvNCG6jU0cLzDlGTWsu6aJHJSh039jpVj60UMYvOz4EWY1VrnLZIOrCMWiy-2pYLmhKDgNznDw",
-  "fileCount": 77,
-  "notes": "新增乔楚同款高清放大节点与快捷入口（版本1/2、2x/4x、0~8原图统一性滑块、无损直传、Avelo极简暗色风格）"
+  "version": "3.0.33",
+  "releasedAt": "2026-12-01T05:53:38.089Z",
+  "patchFileName": "Avelo-Pro-3.0.33.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.33.avelo-patch",
+  "sha256": "bcb0dbfceb57647b8047e7d291977cfca6d804c4e08de7975a1c4ec450b22c58",
+  "archiveSha256": "5b3694ee3b8cc3b6d3ba86a083cf67994e77d3a0b266024e113876c0aeda2113",
+  "signature": "hNL4RyZOmOge8tN5HqwUuL24PiU7ZSk61heFYXisb22injmtoQWRvW78ylaomuyUttjxboZQxJVtg_3V7SG0DA",
+  "fileCount": 1064,
+  "notes": "1. 修复《电商 7 张高转化主副图工作流》打开时的自愈依赖循环；2. 修复未连线高清放大卡片无法拖拽问题；3. 统一高清放大/皮肤编辑器/视频增强下拉框为深色圆角弹层；4. 修复多选包围框与动态比例卡片错位；5. 升级双卡对比为 1:1 大图全屏无边框界面并支持最高 800% 滚轮定点放大平移对比细节"
 }
