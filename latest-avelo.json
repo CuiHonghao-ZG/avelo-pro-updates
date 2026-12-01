@@ -1,11 +1,11 @@
 {
-  "version": "3.0.25",
-  "releasedAt": "2026-12-01T03:16:24.877Z",
-  "patchFileName": "Avelo-Pro-3.0.25.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.25.avelo-patch",
-  "sha256": "001a388fc4022e823b9facdeb26246a3047039b571de4a21ee6965c13109e6b6",
-  "archiveSha256": "47027224efaaec03a88d7351d2e998fb204a4efd2769eb467cfec9f9567a39fc",
-  "signature": "4eXPY8YuJBYgXzEme5qPcTD0eDTtk38VpDwnaexcYDRP3vjStfzID1DagIyVpxGkHwFZoEIznPZIffLfz4WvBg",
-  "fileCount": 1064,
-  "notes": "v3.0.25: 修复乔楚香蕉特价出图解析与防二次扣费、本地57398参考图自动转Base64、SD特价与H3视频端点(/v1/video/generations与/v1/videos)及同事额度100万单位精确换算"
+  "version": "3.0.26",
+  "releasedAt": "2026-12-01T03:37:14.505Z",
+  "patchFileName": "Avelo-Pro-3.0.26.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.26.avelo-patch",
+  "sha256": "441b777b870aa31d2f6168ab9b0fb18e510aa6af3b9043f656e09d8f0dea45b1",
+  "archiveSha256": "aa25a73600e1c3aa459c686254cf4d5ca563578fc0cf475e5cc2d850742ac049",
+  "signature": "9-GDEb3l9WhhxjrRHmBhV2B-XB4afI6rhcesBf7iA4kT8eGSBdFYmwEYQA4V_DHpCu3IGskcvF-Rm42iVKybCQ",
+  "fileCount": 77,
+  "notes": "1. 全链路打通 Agent 四大素材槽位（文档支持 .docx/.doc/.pdf 正文提取与超长折叠，视频自动抽取 4 张全片等距关键帧，音频支持声学节奏切分与语音转写识别）；2. 生图与生视频双保险本地永久存储（自动落盘至本地 outputs 目录 + IndexedDB 备份，打开旧项目自动抢救渠道商临时链接）"
 }
