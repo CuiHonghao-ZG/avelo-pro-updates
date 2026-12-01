@@ -1,11 +1,11 @@
 {
-  "version": "3.0.21",
-  "releasedAt": "2026-12-01T01:34:11.521Z",
-  "patchFileName": "Avelo-Pro-3.0.21.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.21.avelo-patch",
-  "sha256": "ee99c995c090c4888dff79af06ba9d3afc7bb669b5c52311d9d31dfc420b800b",
-  "archiveSha256": "637df6ec04864ee1948cd3c93f0c20030ea1cc63761a1694892264ec12348c0f",
-  "signature": "RJ4iYIY135rYkYtrA959j7dYu82H4qO-KpXGWoKQq76hQKid_0653oHWqNbDRzHh-7T14hSOxvSIl_GGHXHVCA",
+  "version": "3.0.22",
+  "releasedAt": "2026-12-01T02:20:40.844Z",
+  "patchFileName": "Avelo-Pro-3.0.22.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.22.avelo-patch",
+  "sha256": "5361bb483a65b0668568d6d2ad052b65ec1bae2b5cd5686804a02508b49734aa",
+  "archiveSha256": "6f9bfa9f296ceb3a8e0d088b0faf4441dc53631f6c2be92c211aca48fe5453f4",
+  "signature": "COHUyGhwLAcSzbL0axeUmlQClmOSOeBpkBkOW8qZQiwjyKXyZYirGF_61DjLYj3qvrIdkYWpYF8usc3O04KJBw",
   "fileCount": 1064,
-  "notes": "1. 支持接入乔楚画室 API 并支持多通道密钥独立记忆与自由手打切换；2. 节点顶部工具栏新增「替换图片」双向交换图标按钮；3. 项目页改为左键空白区域拖拽框选，消除与右键快捷浮动面板冲突；4. 1:1 还原 TapNow 原版图片放大预览面板，修复顶部裁切；5. 全商城 112 个专家技能 100% 实装完整 SOP 并新增整组运行双并发防超时队列。"
+  "notes": "1. 完整接入乔楚画室官方分组切换（香蕉特价/低价/稳定、GPT特价/稳定、豆包特价/稳定、H3官方/特价）与 1:1 实时人民币单价；2. 修复乔楚生图多协议路由（原生 Gemini generateContent、GPT 图生图 multipart/edits、豆包多参考图 -RefN 自动路由与 16 像素对齐），彻底消除生成失败。"
 }
