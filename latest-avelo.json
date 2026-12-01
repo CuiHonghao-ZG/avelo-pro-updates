@@ -1,11 +1,11 @@
 {
-  "version": "3.0.40",
-  "releasedAt": "2026-12-01T10:36:31.525Z",
-  "patchFileName": "Avelo-Pro-3.0.40.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.40.avelo-patch",
-  "sha256": "9c73063a9d96b2f28dfd7f99546f93923d5489f9824bf644302130ade5a07180",
-  "archiveSha256": "adb992c5482f311dee562a4dd6670f5c25e8b35a3443a5b2a41c05e9c5680104",
-  "signature": "BzHCBJz8hamc9PAk0ZWd5vwsAo7SSM1lPp-IsNyo3_iaW3fzmSXWrfpJPG3NS8OBT2eVCDzB1sUxSj9zef0lCQ",
-  "fileCount": 76,
-  "notes": "优化品牌套件库与产品套件库顶部窗口安全栏及按钮间距"
+  "version": "3.0.41",
+  "releasedAt": "2026-12-01T11:08:55.513Z",
+  "patchFileName": "Avelo-Pro-3.0.41.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.41.avelo-patch",
+  "sha256": "991918b34dfe5d264169ad4f82e879b5fd59d4106d08ff9142303a519d88adc0",
+  "archiveSha256": "211595bd515227d4089805e4a39c0a9b8986f20b199aafeeb2f36c2632e94517",
+  "signature": "w3Lu6diRKeHfEXQPCcR-E1JlqY2LbMwKEgxhhtqVT6aPbEpI-t4MQXuIfR3G3vSE50iXNBgZ8cBfvD7_SmdCAg",
+  "fileCount": 75,
+  "notes": "产品套件新增有床垫/无床垫白底主图双栏管理与带文字/不带文字双版本出图模式"
 }
