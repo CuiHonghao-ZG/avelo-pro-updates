@@ -1,11 +1,11 @@
 {
-  "version": "3.0.22",
-  "releasedAt": "2026-12-01T02:20:40.844Z",
-  "patchFileName": "Avelo-Pro-3.0.22.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.22.avelo-patch",
-  "sha256": "5361bb483a65b0668568d6d2ad052b65ec1bae2b5cd5686804a02508b49734aa",
-  "archiveSha256": "6f9bfa9f296ceb3a8e0d088b0faf4441dc53631f6c2be92c211aca48fe5453f4",
-  "signature": "COHUyGhwLAcSzbL0axeUmlQClmOSOeBpkBkOW8qZQiwjyKXyZYirGF_61DjLYj3qvrIdkYWpYF8usc3O04KJBw",
-  "fileCount": 1064,
-  "notes": "1. 完整接入乔楚画室官方分组切换（香蕉特价/低价/稳定、GPT特价/稳定、豆包特价/稳定、H3官方/特价）与 1:1 实时人民币单价；2. 修复乔楚生图多协议路由（原生 Gemini generateContent、GPT 图生图 multipart/edits、豆包多参考图 -RefN 自动路由与 16 像素对齐），彻底消除生成失败。"
+  "version": "3.0.23",
+  "releasedAt": "2026-12-01T02:35:32.116Z",
+  "patchFileName": "Avelo-Pro-3.0.23.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.23.avelo-patch",
+  "sha256": "22957ef6e0dc9e04dec660c7708a929b73776aa10ab7b0845d7447c33977778b",
+  "archiveSha256": "142d7dff0c28a411649e0745703e0ddb789987e15dc960eb864b157c55fbcd94",
+  "signature": "sKLic2BJoEDCDPggGd0PLt0x1Z1Hy-5K3-CgaCO3k61hjV9yryfG_PXrEBAMnJlOFTwH9T8kBN5MLbTkGA2qCw",
+  "fileCount": 76,
+  "notes": "优化 Agent 节点顶部栏：移除卸载 × 按钮，左侧 Skill 按钮改为纯图标展示并消除右侧拆出胶囊重叠"
 }
