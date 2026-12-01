@@ -1,11 +1,11 @@
 {
-  "version": "3.0.39",
-  "releasedAt": "2026-12-01T09:49:08.365Z",
-  "patchFileName": "Avelo-Pro-3.0.39.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.39.avelo-patch",
-  "sha256": "09b3ae07663cb38dc637de4b9151cfe235be2ef1dcb0e84611fe8094c44818f9",
-  "archiveSha256": "c51ef0ab230d69f9d577fb89bbe58cd9bbec5a24a7d14dcbc67f2e73cfd884e2",
-  "signature": "SjTYNsmZ5UoCdctnST2gwapXLd-cjk9UlTyroUKK4qV7Y7SSDQk7zb234p9xvWXIkgZqHxMp02Dq_jMFLjtxCA",
+  "version": "3.0.40",
+  "releasedAt": "2026-12-01T10:36:31.525Z",
+  "patchFileName": "Avelo-Pro-3.0.40.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.40.avelo-patch",
+  "sha256": "9c73063a9d96b2f28dfd7f99546f93923d5489f9824bf644302130ade5a07180",
+  "archiveSha256": "adb992c5482f311dee562a4dd6670f5c25e8b35a3443a5b2a41c05e9c5680104",
+  "signature": "BzHCBJz8hamc9PAk0ZWd5vwsAo7SSM1lPp-IsNyo3_iaW3fzmSXWrfpJPG3NS8OBT2eVCDzB1sUxSj9zef0lCQ",
   "fileCount": 76,
-  "notes": "修复乔楚 Seedance 全能参考大图拉取断流与 @视频1 动作参考上传"
+  "notes": "优化品牌套件库与产品套件库顶部窗口安全栏及按钮间距"
 }
