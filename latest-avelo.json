@@ -1,11 +1,11 @@
 {
-  "version": "3.0.36",
-  "releasedAt": "2026-12-01T06:37:54.712Z",
-  "patchFileName": "Avelo-Pro-3.0.36.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.36.avelo-patch",
-  "sha256": "0f36754ec501f0b91730ad0bf7846dac70e0a6973c77d4f6638dd8d90fd29caf",
-  "archiveSha256": "c5386ae7c13dd68ca590c09563a65dfee04c843135fab394e4f555dae685b0e5",
-  "signature": "1kMQ1-8zGqhoCW_KvyECMQ8WBnfMXGTgfNOarSMcJLs1ryAJTIUiBaZdO7g06TTsaIHWvxGPRUh90s3qfYEYBw",
+  "version": "3.0.39",
+  "releasedAt": "2026-12-01T09:49:08.365Z",
+  "patchFileName": "Avelo-Pro-3.0.39.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.39.avelo-patch",
+  "sha256": "09b3ae07663cb38dc637de4b9151cfe235be2ef1dcb0e84611fe8094c44818f9",
+  "archiveSha256": "c51ef0ab230d69f9d577fb89bbe58cd9bbec5a24a7d14dcbc67f2e73cfd884e2",
+  "signature": "SjTYNsmZ5UoCdctnST2gwapXLd-cjk9UlTyroUKK4qV7Y7SSDQk7zb234p9xvWXIkgZqHxMp02Dq_jMFLjtxCA",
   "fileCount": 76,
-  "notes": "1. 修复乔楚 SD特价 (Seedance 2.0/2.5) 挂载本地参考图报 400 的问题（自动转公网直链并清洗嵌套报错文案）；2. 移除乔楚后台未配置价格的 官方H3(特价) 避免误选报错；3. 新增「第二中转站并发通道」，支持同时填写乔楚与 xy.poloapi.com 两个 Key 免切换并存生效"
+  "notes": "修复乔楚 Seedance 全能参考大图拉取断流与 @视频1 动作参考上传"
 }
