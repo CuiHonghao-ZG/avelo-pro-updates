@@ -1,11 +1,11 @@
 {
-  "version": "3.0.34",
-  "releasedAt": "2026-12-01T06:05:37.604Z",
-  "patchFileName": "Avelo-Pro-3.0.34.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.34.avelo-patch",
-  "sha256": "7db322890419847fec18ac036a5ebe926b49eacb18fa96f11f1a66969763de54",
-  "archiveSha256": "9166ca48c0bf013768b2a65dbbfd1c31a281c63dca44dbe2fd436e948833e1d4",
-  "signature": "lD4MF0hzg6yP_oIBLlh5POtdlLy2JX_ZQFjY0qxFqVURRf0-D9T3qr69bO5jSfUzW9EwiOgD6BdOm-ahlZTVBQ",
+  "version": "3.0.35",
+  "releasedAt": "2026-12-01T06:36:16.029Z",
+  "patchFileName": "Avelo-Pro-3.0.35.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.35.avelo-patch",
+  "sha256": "453a3473d58e86d823a94c229ee8cf224c9c01c916076c7fdeaa67dc44543c93",
+  "archiveSha256": "80c96fb6437e2dda62330f1d087b2335dd2415e0bbeace6ee69bbb82551b1f29",
+  "signature": "at-Fw8McFtcIWvlvC7KBGEWzo3RJ0tjeGBcyd35uT6H_6JX4AY3eGvfvtfVGRaSP16xuomnf1BwPEMeZy2qyBg",
   "fileCount": 1064,
-  "notes": "v3.0.34: 修复画布卡片连线两端悬空未贴合卡片边缘问题；同步包含高清放大未连线自由拖动、深色下拉抽屉、多选外框贴合、全屏800%滚轮缩放对比界面与项目打开修复"
+  "notes": "修复放大专属模型污染全局粘性生图参数引发的 React #185 无限更新保护异常"
 }
