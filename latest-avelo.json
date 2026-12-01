@@ -1,11 +1,11 @@
 {
-  "version": "3.0.24",
-  "releasedAt": "2026-12-01T02:57:42.643Z",
-  "patchFileName": "Avelo-Pro-3.0.24.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.24.avelo-patch",
-  "sha256": "05ccb5358157055d5b01f16dbe11b9e17ecbe124718b571fd63cd643c4366d33",
-  "archiveSha256": "d9c5249956dbc969ed020c3bcf218397b4ccaa89d11524460e8f1ce94fd519d4",
-  "signature": "0Wx1s568zFhZpiNoxj-mlWzX3N56orj88HhUby65yBV2hkc5iLPmX2YCAaXoJ-bA3fVGnhb7jvFLFibVfKQqAg",
-  "fileCount": 76,
-  "notes": "修复视频拖入画布无法预览：拖入/上传视频直接生成原生视频播放卡片（含跨重启持久化、截帧/分镜拆解），并同步支持历史文件节点内嵌视频与音频预览"
+  "version": "3.0.25",
+  "releasedAt": "2026-12-01T03:16:24.877Z",
+  "patchFileName": "Avelo-Pro-3.0.25.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.25.avelo-patch",
+  "sha256": "001a388fc4022e823b9facdeb26246a3047039b571de4a21ee6965c13109e6b6",
+  "archiveSha256": "47027224efaaec03a88d7351d2e998fb204a4efd2769eb467cfec9f9567a39fc",
+  "signature": "4eXPY8YuJBYgXzEme5qPcTD0eDTtk38VpDwnaexcYDRP3vjStfzID1DagIyVpxGkHwFZoEIznPZIffLfz4WvBg",
+  "fileCount": 1064,
+  "notes": "v3.0.25: 修复乔楚香蕉特价出图解析与防二次扣费、本地57398参考图自动转Base64、SD特价与H3视频端点(/v1/video/generations与/v1/videos)及同事额度100万单位精确换算"
 }
