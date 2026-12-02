@@ -1,11 +1,11 @@
 {
-  "version": "3.0.41",
-  "releasedAt": "2026-12-01T11:08:55.513Z",
-  "patchFileName": "Avelo-Pro-3.0.41.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.41.avelo-patch",
-  "sha256": "991918b34dfe5d264169ad4f82e879b5fd59d4106d08ff9142303a519d88adc0",
-  "archiveSha256": "211595bd515227d4089805e4a39c0a9b8986f20b199aafeeb2f36c2632e94517",
-  "signature": "w3Lu6diRKeHfEXQPCcR-E1JlqY2LbMwKEgxhhtqVT6aPbEpI-t4MQXuIfR3G3vSE50iXNBgZ8cBfvD7_SmdCAg",
-  "fileCount": 75,
-  "notes": "产品套件新增有床垫/无床垫白底主图双栏管理与带文字/不带文字双版本出图模式"
+  "version": "3.0.42",
+  "releasedAt": "2026-12-02T21:52:32.421Z",
+  "patchFileName": "Avelo-Pro-3.0.42.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.42.avelo-patch",
+  "sha256": "2cd30fef88a846de4c6524459f326b60ad61babf6e425660916c6229163728fe",
+  "archiveSha256": "b7fbe4a57b298e067df41ccb4f23981e92eb53e3dd14a07da3f5e8797fe5ebbc",
+  "signature": "mJPw4F03XT0HMWuKaJ2zC20ctHHffMiXTusuS0s2bxWNy9yZOXwLIMepEaSjEHGdAL8Hynd0v4cyh0KMnnBXDw",
+  "fileCount": 1171,
+  "notes": "v3.0.42：新增专家角色三段式策划串联与一键拆屏、AI自动调控3D产品台多机位取景、动态电动床无级升降与法线/深度切换、Q键批量堆叠循环与画廊打包下载、H/V翻转与Ctrl+C复制原图"
 }
