@@ -1,11 +1,11 @@
 {
-  "version": "3.0.50",
-  "releasedAt": "2026-12-09T10:36:59.976Z",
-  "patchFileName": "Avelo-Pro-3.0.50.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.50/Avelo-Pro-3.0.50.avelo-patch",
-  "sha256": "ee5b880579361d51cab5e2473d20f505232a966e96583db1288822fb30b42c6c",
-  "archiveSha256": "e3d1d8f7243bc3f7bb3541333bf2066d2da3a283d7fc2d2927269f7d28bf051e",
-  "signature": "CUBCxnPr_iOa-EmZd_Wr_FzSkMcWOxr_d07_XIKkigkEU68969eZPJJxacmgQ-wVcrZ6PSICf9HPS0G_7EeGCA",
+  "version": "3.0.51",
+  "releasedAt": "2026-12-09T10:42:42.739Z",
+  "patchFileName": "Avelo-Pro-3.0.51.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.51/Avelo-Pro-3.0.51.avelo-patch",
+  "sha256": "07ed887232c3546237db123d7bdca4736f2fe349973056158d373da8fc943832",
+  "archiveSha256": "aec70fdbf3eb1abfa8e5db7ad31ec559f46a3b0239c6111bb1f7c6e0bbb811db",
+  "signature": "4CapedMjKwkIx04xQs8JwdGpazBD8_V-kpXTlQemwbB802cNztsb1iwNDm8RvgfLw4f3y1AWpMFUyw5hWOz-AQ",
   "fileCount": 146,
-  "notes": "修复乔楚特价通道（-uselg / -78ai）及图生图请求上游挂起导致无限卡「生成中...」的问题（新增 150s~180s 全程请求与响应体超时熔断自动报错/重试）；在生成中卡片遮罩与右侧「批量接收中」堆叠卡内均新增一键「□ 停止」按钮。"
+  "notes": "1:1 对齐 LibTV 出图后选中态：图片生成完成后及点击选中任何已生成卡片时，底部提示词与控制台面板默认保持展开显示（点击空白处自动隐藏，顶栏「改词」可临时收起/展开）；同时在提示词「图片 1 / 图片 2」引用胶囊内补齐对应参考图小缩略图。"
 }
