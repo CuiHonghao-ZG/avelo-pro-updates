@@ -1,11 +1,11 @@
 {
-  "version": "3.0.54",
-  "releasedAt": "2026-12-09T11:16:07.119Z",
-  "patchFileName": "Avelo-Pro-3.0.54.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.54/Avelo-Pro-3.0.54.avelo-patch",
-  "sha256": "10f192846044f885f23d4db1b6411c78b3136a980b67f83c7b2e68c4a6e125ec",
-  "archiveSha256": "768a4a8950cf6de709f1711e01232c18663958ac5073896e28104b7a742b8975",
-  "signature": "czzWJHT8-ZNJj8sD4lxMnt7Fabclbwj3b34IzNeUlZn2sEMeLATBFtXRzOudefrnZWbfIWVB9kxU1fYzGVmfCg",
-  "fileCount": 146,
-  "notes": "1:1 对齐 LibTV 预设提示词纯黑灰界面：彻底去除青蓝配色，升级为无框顶栏页签、圆角竖排正文预览卡 + 底部外置标题、右上角「视图密度」3~7 列无级滑块、悬停查看全文/一键添加，并同步内置 LibTV 18 款官方提示词预设。"
+  "version": "4.0.0",
+  "releasedAt": "2026-12-09T18:49:18.251Z",
+  "patchFileName": "Avelo-Pro-4.0.0.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.0/Avelo-Pro-4.0.0.avelo-patch",
+  "sha256": "8b91e4bdd551ff18a6c9f5a96c98badfa0253a1066c68c2b7107c8327722c117",
+  "archiveSha256": "5cbace71c8aa3aafa06724df65ed59b61877113d4adefae886fc60b434fafb29",
+  "signature": "tr6c2HcLXaK8wbOsajQmf5nB3qPavRPk0kPFoYUnqpPWAOZhDzDR1X7Udhl0NJFJryGM2KMe5HmS_RWpzEe2Ag",
+  "fileCount": 184,
+  "notes": "Avelo Pro v4.0.0 官方签名热更新包"
 }
