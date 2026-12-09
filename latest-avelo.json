@@ -1,11 +1,11 @@
 {
-  "version": "3.0.49",
-  "releasedAt": "2026-12-09T10:27:46.594Z",
-  "patchFileName": "Avelo-Pro-3.0.49.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.49/Avelo-Pro-3.0.49.avelo-patch",
-  "sha256": "5a2686f24423c08fbf6fb117020e2563266ec08dd3ef191e0ac9d7f1fcd17758",
-  "archiveSha256": "8827b9ffbb1da40687bdba15de077b35b46d307a9a117cd5139605a714f9eeab",
-  "signature": "yk8znnKUW7DxvxEfRa720TI4cq4aT57iuhpCOdBsX1STdDeIsHNP07NARQPQu0yJ5bqFWeXb2_S8cuiJB9OaCw",
+  "version": "3.0.50",
+  "releasedAt": "2026-12-09T10:36:59.976Z",
+  "patchFileName": "Avelo-Pro-3.0.50.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.50/Avelo-Pro-3.0.50.avelo-patch",
+  "sha256": "ee5b880579361d51cab5e2473d20f505232a966e96583db1288822fb30b42c6c",
+  "archiveSha256": "e3d1d8f7243bc3f7bb3541333bf2066d2da3a283d7fc2d2927269f7d28bf051e",
+  "signature": "CUBCxnPr_iOa-EmZd_Wr_FzSkMcWOxr_d07_XIKkigkEU68969eZPJJxacmgQ-wVcrZ6PSICf9HPS0G_7EeGCA",
   "fileCount": 146,
-  "notes": "优化画布长连线体验：悬停连线时，断开连线 × 按钮实时跟随鼠标在线条上的位置出现（自动避让两端节点 + 接口并带点击防抖锁定），无需再移到连线正中间断开。"
+  "notes": "修复乔楚特价通道（-uselg / -78ai）及图生图请求上游挂起导致无限卡「生成中...」的问题（新增 150s~180s 全程请求与响应体超时熔断自动报错/重试）；在生成中卡片遮罩与右侧「批量接收中」堆叠卡内均新增一键「□ 停止」按钮。"
 }
