@@ -1,11 +1,11 @@
 {
-  "version": "3.0.47",
-  "releasedAt": "2026-12-09T06:55:37.197Z",
-  "patchFileName": "Avelo-Pro-3.0.47.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.47.avelo-patch",
-  "sha256": "19555630bba4e02027af8329f15098a6e132e1982de84c0bf6eb69c7253e26aa",
-  "archiveSha256": "ef7741b8fa932ac3de87012c76177e840e4bc5caca4354f719c5286624d2614a",
-  "signature": "qBSH0E_Jr12kbL8ejOWCF1UMobCnsc7oRKPXt_RpHL2vevWLYKYR19Oapnza_kG4HNMeyz2IICzQZn7b2gFeDQ",
-  "fileCount": 1181,
-  "notes": "v3.0.47：根治堆叠画廊与批量生图裂图问题（三重保险落盘 + 本机端口动态重写 + 多级容错自愈）"
+  "version": "3.0.48",
+  "releasedAt": "2026-12-09T10:15:02.944Z",
+  "patchFileName": "Avelo-Pro-3.0.48.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.48/Avelo-Pro-3.0.48.avelo-patch",
+  "sha256": "becf37095eda27b08e6b4791a47733c471f9c393ddf8aa0e207a80a3090e3ea3",
+  "archiveSha256": "75bd16d129e49f866299b89270d8d92faca6a6c0c939ac9a7709102d05bf0763",
+  "signature": "5mn2Q6HZ2BkgDWkkeHeHwJCP_gUDrSCRku_-XOtRfck-az7-_lwXYD50XRkqYOiQWYuGbxZB7DAki_bOZw5mDw",
+  "fileCount": 1254,
+  "notes": "1. 图片生成节点与堆叠 1:1 对齐 LibTV 交互：多图扇形堆叠、主图锚定原地展开宫格、历史版本与输入更新提醒；2. 影视指导栏升级：新增「麒麟精选」8 款商拍风格、我的风格/最近使用/我的配色/我的构图及真机相机光学预览；3. 极简化底部控制台排版与高级设置。"
 }
