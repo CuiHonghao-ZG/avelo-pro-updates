@@ -1,11 +1,11 @@
 {
-  "version": "3.0.53",
-  "releasedAt": "2026-12-09T11:08:55.714Z",
-  "patchFileName": "Avelo-Pro-3.0.53.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.53/Avelo-Pro-3.0.53.avelo-patch",
-  "sha256": "05c204b01b56d2bb3038a244f0879a93cbdb308eb11b9cec28b79762215e77cb",
-  "archiveSha256": "27ae1a28d1a4083c2d19bf0c88879c518b28ea773f4cc81d5f4ff8c4d39cf87d",
-  "signature": "h6bZ__iaqtb8qujKsUDNctw7iS0hCGXlG9loQNp_nawi89ALB2r_I7SGHoTOZTw0JKo1yaJXCsYUk-dZZKeRCA",
+  "version": "3.0.54",
+  "releasedAt": "2026-12-09T11:16:07.119Z",
+  "patchFileName": "Avelo-Pro-3.0.54.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.54/Avelo-Pro-3.0.54.avelo-patch",
+  "sha256": "10f192846044f885f23d4db1b6411c78b3136a980b67f83c7b2e68c4a6e125ec",
+  "archiveSha256": "768a4a8950cf6de709f1711e01232c18663958ac5073896e28104b7a742b8975",
+  "signature": "czzWJHT8-ZNJj8sD4lxMnt7Fabclbwj3b34IzNeUlZn2sEMeLATBFtXRzOudefrnZWbfIWVB9kxU1fYzGVmfCg",
   "fileCount": 146,
-  "notes": "1:1 对齐 LibTV「聚焦」局部特写分镜功能：支持悬停弹出 320x180 动态演示预览浮窗、点击进入画布局部框选聚焦编辑模式（支持自由拖拽/8向缩放/画幅比例吸附/自动连线）、参考栏 42x42 聚焦小卡二次编辑，以及选框确认后无词直出或补充细节提示词生成高清特写分镜。"
+  "notes": "1:1 对齐 LibTV 预设提示词纯黑灰界面：彻底去除青蓝配色，升级为无框顶栏页签、圆角竖排正文预览卡 + 底部外置标题、右上角「视图密度」3~7 列无级滑块、悬停查看全文/一键添加，并同步内置 LibTV 18 款官方提示词预设。"
 }
