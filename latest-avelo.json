@@ -1,11 +1,11 @@
 {
-  "version": "3.0.43",
-  "releasedAt": "2026-12-03T16:44:08.882Z",
-  "patchFileName": "Avelo-Pro-3.0.43.avelo-patch",
-  "patchUrl": "./Avelo-Pro-3.0.43.avelo-patch",
-  "sha256": "4a4f1b91b207233e090799dcdbb3e6f1f01808a5fdb16ca7a83a3ccd1c07ad7c",
-  "archiveSha256": "f3c1dc4fe7cf32bb1f01b1310745f9c7506e811870e3fd1539f33b2e9285cb52",
-  "signature": "sXllgxdcroDT7L7ldMoNuILjFewmnypTJvDA23Eysv6ymb4-_GQV0NDh8Eu_Znn4CWMtG08q8AYkbnKWG1SkAg",
+  "version": "3.0.47",
+  "releasedAt": "2026-12-09T06:55:37.197Z",
+  "patchFileName": "Avelo-Pro-3.0.47.avelo-patch",
+  "patchUrl": "./Avelo-Pro-3.0.47.avelo-patch",
+  "sha256": "19555630bba4e02027af8329f15098a6e132e1982de84c0bf6eb69c7253e26aa",
+  "archiveSha256": "ef7741b8fa932ac3de87012c76177e840e4bc5caca4354f719c5286624d2614a",
+  "signature": "qBSH0E_Jr12kbL8ejOWCF1UMobCnsc7oRKPXt_RpHL2vevWLYKYR19Oapnza_kG4HNMeyz2IICzQZn7b2gFeDQ",
   "fileCount": 1181,
-  "notes": "v3.0.43：新增「德系精工·包豪斯暖调商拍系统」与「高奢商业广告大片重塑与成套导演」两套旗舰 Skill（含无水印母图与实战范本库）及画布首排同源滤镜预设"
+  "notes": "v3.0.47：根治堆叠画廊与批量生图裂图问题（三重保险落盘 + 本机端口动态重写 + 多级容错自愈）"
 }
