@@ -1,11 +1,11 @@
 {
-  "version": "3.0.48",
-  "releasedAt": "2026-12-09T10:15:02.944Z",
-  "patchFileName": "Avelo-Pro-3.0.48.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.48/Avelo-Pro-3.0.48.avelo-patch",
-  "sha256": "becf37095eda27b08e6b4791a47733c471f9c393ddf8aa0e207a80a3090e3ea3",
-  "archiveSha256": "75bd16d129e49f866299b89270d8d92faca6a6c0c939ac9a7709102d05bf0763",
-  "signature": "5mn2Q6HZ2BkgDWkkeHeHwJCP_gUDrSCRku_-XOtRfck-az7-_lwXYD50XRkqYOiQWYuGbxZB7DAki_bOZw5mDw",
-  "fileCount": 1254,
-  "notes": "1. 图片生成节点与堆叠 1:1 对齐 LibTV 交互：多图扇形堆叠、主图锚定原地展开宫格、历史版本与输入更新提醒；2. 影视指导栏升级：新增「麒麟精选」8 款商拍风格、我的风格/最近使用/我的配色/我的构图及真机相机光学预览；3. 极简化底部控制台排版与高级设置。"
+  "version": "3.0.49",
+  "releasedAt": "2026-12-09T10:27:46.594Z",
+  "patchFileName": "Avelo-Pro-3.0.49.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v3.0.49/Avelo-Pro-3.0.49.avelo-patch",
+  "sha256": "5a2686f24423c08fbf6fb117020e2563266ec08dd3ef191e0ac9d7f1fcd17758",
+  "archiveSha256": "8827b9ffbb1da40687bdba15de077b35b46d307a9a117cd5139605a714f9eeab",
+  "signature": "yk8znnKUW7DxvxEfRa720TI4cq4aT57iuhpCOdBsX1STdDeIsHNP07NARQPQu0yJ5bqFWeXb2_S8cuiJB9OaCw",
+  "fileCount": 146,
+  "notes": "优化画布长连线体验：悬停连线时，断开连线 × 按钮实时跟随鼠标在线条上的位置出现（自动避让两端节点 + 接口并带点击防抖锁定），无需再移到连线正中间断开。"
 }
