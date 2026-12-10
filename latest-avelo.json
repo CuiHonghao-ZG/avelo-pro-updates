@@ -1,11 +1,11 @@
 {
-  "version": "4.0.14",
-  "releasedAt": "2026-12-10T09:47:26.538Z",
-  "patchFileName": "Avelo-Pro-4.0.14.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.14.avelo-patch",
-  "sha256": "9b9cec0e18b49d4ee10697addb6f89677e453da6cd3ef25dc57bc86daa4e2fe9",
-  "archiveSha256": "bfe9afd3e7c69b8d7582f5f1826feccdb56ec952e2231853c7fc67cf781c9a59",
-  "signature": "K5oJvUyrEBkXq_Tx_7aTO0nLRSt20orrgh0fNWhrbQvjFD7QlRxGrQfigJwhNwqSPHKj7BPGAX2y19X3OWt-Bg",
-  "fileCount": 131,
-  "notes": "v4.0.14: 资产中心新增全局统一「GLB 模型库」(SHA-256去重零复制)，产品套件、3D产品台与3D导演台统一纯引用调用"
+  "version": "4.0.15",
+  "releasedAt": "2026-12-10T10:42:12.366Z",
+  "patchFileName": "Avelo-Pro-4.0.15.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.15.avelo-patch",
+  "sha256": "49bb185d96e199fae564facea4631d8de7d248ffe162917bf175bd6f0ace5942",
+  "archiveSha256": "87ba3b4dfbd087770b9a38f4cc6b15a69c0478ca34183cdbbc675ccafac52aa7",
+  "signature": "hE39-EpVdou1jFfDLTfqKs4jIagM3u1a7Ft7oAlCgV4ck5n4a5Miq158oOFibKwKEB04EZP5Beo3X4ovMCk3DQ",
+  "fileCount": 139,
+  "notes": "1. 双 3D 台新增 3ds Max 级「相机垂直（两点透视）」开关（默认关闭）；2. 3D 产品台全屏升级右侧贴边检视侧栏并修复型号菜单左半边裁切；3. 会话生图放大预览极简化并支持 Windows 原生右键复制/另存为与点击空白关闭；4. GLB 模型库精简去杂字并补齐框选、右键管理及 3D 产品台/预演台快捷入口；5. 顶栏精简为「设置」，乔楚画室设为默认主端口、APIPod 为备用端口并重构网络与诊断看板。"
 }
