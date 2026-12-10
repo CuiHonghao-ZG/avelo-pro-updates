@@ -1,11 +1,11 @@
 {
-  "version": "4.0.12",
-  "releasedAt": "2026-12-10T08:34:14.253Z",
-  "patchFileName": "Avelo-Pro-4.0.12.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.12.avelo-patch",
-  "sha256": "1144ed3283278389d84afc73cc02f5fe33080a5c1a5610771273257ac6a48ab8",
-  "archiveSha256": "02b8aae590af34e05efe9d138018dc7c7aef199b8544541e89374b4ff4cd8012",
-  "signature": "KXnkA1QRtCbFwvCyXXXBYPOOQ2X3Y4znWclZav1XlfCUnVpcIYefAmbz8FfDtoY8ZfMPcYUIxtz4PjbAdKBaBA",
-  "fileCount": 116,
-  "notes": "v4.0.12：1. 会话生图全面回归纯正黑白灰无彩色高质感体系（去除全部绿色/红色色块）；2. 底部生成控制台与上方会话流960px双侧严丝合缝对齐；3. 错误提示压缩为紧凑单行横条并将重试按钮右置；4. 过滤跨通道残留模型原始ID。"
+  "version": "4.0.13",
+  "releasedAt": "2026-12-10T09:15:31.929Z",
+  "patchFileName": "Avelo-Pro-4.0.13.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.13.avelo-patch",
+  "sha256": "87705b724c05c508c2b99afb6bd07fabd26948345b207c62f3260041c2f6b4a9",
+  "archiveSha256": "d7c9a9112dc5674e00073dd28bddfa5897a46f5f4fe8d7d32bd9c580b1e89865",
+  "signature": "6Zi6r4K5AehhFjrG1qIlgnxgoU3gM8ehOZzcCf6GSXoKlkp1htYuUQ_zW122xgS8SbUcPYne0Ib-LeRBYreVBA",
+  "fileCount": 130,
+  "notes": "v4.0.13: 修复产品台官方GLB残留与导入热同步(严格保留用户自导模型)、全屏右侧悬浮排版与零跳动锁视角、对齐TapNow #0e0e0e深黑点阵底色"
 }
