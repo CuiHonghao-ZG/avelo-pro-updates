@@ -1,11 +1,11 @@
 {
-  "version": "4.0.20",
-  "releasedAt": "2026-12-10T14:29:32.192Z",
-  "patchFileName": "Avelo-Pro-4.0.20.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.20.avelo-patch",
-  "sha256": "62b720c094623c890bd2151ff3d2fa02a7ada3eab44d4d66b9262e6b3be6c567",
-  "archiveSha256": "7c9806d9659f512f3b00472cfa4e423d48c53a4eeadedfd1aeb6fac27b3be333",
-  "signature": "xe6zkGstVtrSHqSezdpIRe6u1EnJ64xOQJJ03Sz6q_Gdg1zCgPCTenEZB6YQY0XkUC48rFCc7karcQiQ4CzmDg",
+  "version": "4.0.21",
+  "releasedAt": "2026-12-10T16:47:13.113Z",
+  "patchFileName": "Avelo-Pro-4.0.21.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.21.avelo-patch",
+  "sha256": "93212786bd63cb3bcf39c26ce0e6360453ca1a08b044aa9d68cc5999a50f439b",
+  "archiveSha256": "c4bc58050bb1f356c83a6a6786c0fe3f8ca5768db506611c525d617030611058",
+  "signature": "2dKfOSy-DaAClW41v9OqY6Zu5rsaCGR3gq0spbBpgzSVtJIC0FmikYb8CVl7UH_Tr25jUHSsg2AME_5mIlgFBQ",
   "fileCount": 137,
-  "notes": "1. 锁定画布风格/配色/构图面板固定高度，切换页签不再上下跳动；移除画布内新建风格入口，统一在外部 4 步工坊训练\n2. 外部 4 步工坊与「我的创建」新增全员「发布」按钮，点击自动上传至飞书精选投稿中心，待提炼后热更新下发进全员「麒麟精选」\n3. 升级 4 步工坊发布前真实自测台（支持 1K/2K/4K、1/2/4 张多图及点击全黑大图审片）"
+  "notes": "1. 画布 Agent 节点与技能面板 1:1 升级（默认标题 Agent 并随切换/移除技能自动同步，支持 / 唤起技能、运行后生成调用演示、重新开始确认弹窗）；2. 文本节点升级（顶栏标色/字号/下载、底部文本生成面板、TipTap 富文本编辑弹窗及全屏顶栏避让修复）；3. 右下角对话胶囊与输入框发光呼吸灯及全画布 rounded-2xl 大圆角统一"
 }
