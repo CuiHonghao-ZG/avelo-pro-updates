@@ -1,11 +1,11 @@
 {
-  "version": "4.0.5",
-  "releasedAt": "2026-12-10T03:30:27.437Z",
-  "patchFileName": "Avelo-Pro-4.0.5.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.5/Avelo-Pro-4.0.5.avelo-patch",
-  "sha256": "ed1cca4f389dabc8f3b420181890734c9c07ec87e81c82d2902dd19e49ed640d",
-  "archiveSha256": "1b271ff86eaef1284c5ab9663074098e190700aea57b5859a8b68867037c2f76",
-  "signature": "8-joDoCADFWzQCNDb4ydx4CcG2R3-hnOHkxuTDMnA7CiM_6Y1jbUvgQQ0hNFviF87mSGsQ5VsSVnGK1-eihvCw",
-  "fileCount": 203,
-  "notes": "v4.0.5：1. 3D模特与2米床垫真实比例校准(0.88x)及四区闭环无缝贴合；2. 顶栏项目与资产中心分离，新增角色套件与品牌模特池双向互通；3. 3D导演台右侧面板自适应修复并接入床上人物跟随；4. 会话生图新增左上角资产历史抽屉、1:1/4K/1张首次默认与参数记忆、紧凑底栏；5. 产品3D台全屏三中线对齐并移除人物绿点。"
+  "version": "4.0.6",
+  "releasedAt": "2026-12-10T03:46:29.681Z",
+  "patchFileName": "Avelo-Pro-4.0.6.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.6/Avelo-Pro-4.0.6.avelo-patch",
+  "sha256": "7e5b2295d71f09c3252fd1534decaf3711762eeb673c1a710dd2d1c9bc014f86",
+  "archiveSha256": "659813da4967edb93da3167570c984daeae6afb99611662bd8076e9a69e7f91b",
+  "signature": "ZvzrUo6KwnwCfPP5TVVJjbynwYgz2u6n4-vsVIChQVTkFJzqDhw5GcDeMpgSWx19PXL8RGJfWsux-qWlEeQPBQ",
+  "fileCount": 204,
+  "notes": "v4.0.6：1. 支持自由选择项目与生成资产存储位置，修改目录时自动迁移全部旧项目与历史生成资产；2. 解除内置床架 .glb 模型与内置产品套件删除限制，支持永久删除不复活。"
 }
