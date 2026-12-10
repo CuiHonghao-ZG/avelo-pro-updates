@@ -1,11 +1,11 @@
 {
-  "version": "4.0.17",
-  "releasedAt": "2026-12-10T11:21:14.058Z",
-  "patchFileName": "Avelo-Pro-4.0.17.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.17.avelo-patch",
-  "sha256": "674f53db22d2b4d9eceb76c7216ee2bfc929b496b93f4292a8f5b6322bcaf715",
-  "archiveSha256": "417112a730b0255f5498b20254205f51cd238e6fee8b3389fe76417412373f6a",
-  "signature": "Mc-y9jvJLm3mDrRAw6iJQnOPkwwai6GfcstyhqNjwtBNF2OXmQds4CKueipR-MgHh8aLMmPzi7vohXl7MsYcBA",
-  "fileCount": 137,
-  "notes": "恢复多图生成默认扇形堆叠与原地展开宫格（下载/设为主图/收起）、修复乔楚全渠道多图并发生成，并统一画布/堆叠/会话生图/资产双击放大为 LibTV 同款全黑详情面板"
+  "version": "4.0.18",
+  "releasedAt": "2026-12-10T11:39:18.999Z",
+  "patchFileName": "Avelo-Pro-4.0.18.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.18.avelo-patch",
+  "sha256": "39e73caae11105402fa2d963f01216b994863896f969f703ee09d0445dc8458b",
+  "archiveSha256": "dc6d544d36033ab807d6dc4d683a08e55530f721e7d561a162c2531daf63636e",
+  "signature": "oaIWtYFAQ4eRrOIbI4j5_TS-DIigAbLw4z_oS1opfk31ZeN-hplSpC8zo-qv0WUs3PNRPUJovxBG22WyEo_6Cg",
+  "fileCount": 244,
+  "notes": "修复工作流公共模板缩略图不显示问题，并恢复生图节点生成期间零等待连续点击并发生成自动叠入同一扇形堆叠卡"
 }
