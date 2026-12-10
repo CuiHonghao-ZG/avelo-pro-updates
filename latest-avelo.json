@@ -1,11 +1,11 @@
 {
-  "version": "4.0.11",
-  "releasedAt": "2026-12-10T08:26:07.502Z",
-  "patchFileName": "Avelo-Pro-4.0.11.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.11.avelo-patch",
-  "sha256": "eef3cadf72f5e37eb072959a4285a476a947cc89ddd71bbeddba41cb12c71074",
-  "archiveSha256": "b53f75e800e61ccdf12ed8a90e3f9bbbdbb39e26f834cff5a3214728bf7f6242",
-  "signature": "3dxE92GOouKwSpc368NNhdMJ1fOz42K5B6DiV4AvPl0lm9U7zUppwwD0VA7TMLDdkEpDrntO6kF80NyKQkZWCQ",
+  "version": "4.0.12",
+  "releasedAt": "2026-12-10T08:34:14.253Z",
+  "patchFileName": "Avelo-Pro-4.0.12.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.12.avelo-patch",
+  "sha256": "1144ed3283278389d84afc73cc02f5fe33080a5c1a5610771273257ac6a48ab8",
+  "archiveSha256": "02b8aae590af34e05efe9d138018dc7c7aef199b8544541e89374b4ff4cd8012",
+  "signature": "KXnkA1QRtCbFwvCyXXXBYPOOQ2X3Y4znWclZav1XlfCUnVpcIYefAmbz8FfDtoY8ZfMPcYUIxtz4PjbAdKBaBA",
   "fileCount": 116,
-  "notes": "v4.0.11：1. 会话生图全面升级（单行提示词折叠+使用提示词/引用参数双胶囊、真实像素尺寸回显、单图5键栏、红心收藏、跨组多选与底部批量操作栏、左侧生成/素材库/资产/收藏四合一抽屉、底部输入框Ctrl+V贴图/AI润色/机位灵感/功能预设）；2. 新增图5同款全屏看图与左侧13项原地AI精修工作台（扩图/裁剪/多角度/姿势裂变/全景图/放大/快速切分/高清/打光/产品精修/翻译图片/去背景/去水印）；3. 修复APIPod (api.apipod.ai/v1) 67位密钥自动归位与Nano Banana 3 (8K/超分/抠图)及Seedream 5.5双通道兼容。"
+  "notes": "v4.0.12：1. 会话生图全面回归纯正黑白灰无彩色高质感体系（去除全部绿色/红色色块）；2. 底部生成控制台与上方会话流960px双侧严丝合缝对齐；3. 错误提示压缩为紧凑单行横条并将重试按钮右置；4. 过滤跨通道残留模型原始ID。"
 }
