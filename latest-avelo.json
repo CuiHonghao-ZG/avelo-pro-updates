@@ -1,11 +1,11 @@
 {
-  "version": "4.0.18",
-  "releasedAt": "2026-12-10T11:39:18.999Z",
-  "patchFileName": "Avelo-Pro-4.0.18.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.18.avelo-patch",
-  "sha256": "39e73caae11105402fa2d963f01216b994863896f969f703ee09d0445dc8458b",
-  "archiveSha256": "dc6d544d36033ab807d6dc4d683a08e55530f721e7d561a162c2531daf63636e",
-  "signature": "oaIWtYFAQ4eRrOIbI4j5_TS-DIigAbLw4z_oS1opfk31ZeN-hplSpC8zo-qv0WUs3PNRPUJovxBG22WyEo_6Cg",
-  "fileCount": 244,
-  "notes": "修复工作流公共模板缩略图不显示问题，并恢复生图节点生成期间零等待连续点击并发生成自动叠入同一扇形堆叠卡"
+  "version": "4.0.19",
+  "releasedAt": "2026-12-10T13:22:03.796Z",
+  "patchFileName": "Avelo-Pro-4.0.19.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.19.avelo-patch",
+  "sha256": "f0b1b4574e80c84764088e72572e04e115a4ef7eaf0bcb82e3e7bbd23c9daaad",
+  "archiveSha256": "5c95fe7b24ea24d1f70844714f36688c767c196d2ae1fc8f1bb27ea2711dfa8d",
+  "signature": "gPXWIqXDr6D7poSqIFUFL6sWvoSfzo5Njm8gU-tI4_9VPBjzbrPD6B22dsdW1MbwdVYXfw3uR05i9T8_ySg1Dw",
+  "fileCount": 137,
+  "notes": "打通画布风格弹窗与顶栏风格与模板广场双向实时同步（自建/导入、星标收藏、最近使用、参考垫图），清除广场重复旧卡并补齐18款影视风格"
 }
