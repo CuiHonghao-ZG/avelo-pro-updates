@@ -1,11 +1,11 @@
 {
-  "version": "4.0.8",
-  "releasedAt": "2026-12-10T04:04:27.028Z",
-  "patchFileName": "Avelo-Pro-4.0.8.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.8/Avelo-Pro-4.0.8.avelo-patch",
-  "sha256": "2d45eab00c48ab3ca88707fc1e838996ed178e77ab125421db8de44a1d7a8810",
-  "archiveSha256": "a8c6d17cb3511d296892ade796cef347133647e71effffd9ed6f63c03253b562",
-  "signature": "txIOLj5FXn8JcJZtLTY7ulKyy_bja4C569ec7JD-hvkUr7W4ElJOGyFlzLJTeCTEKt-QjAHgAD1Ld6-TehBEDg",
-  "fileCount": 207,
-  "notes": "v4.0.8：1. 补齐乔楚画室 Nano Banana 3 全通道模型（香蕉特价 ¥0.08/次 + 香蕉稳定 1K/2K/4K/8K 及最高 14 张参考图支持）；2. 新增软件内五维一键故障诊断与脱敏报告导出 (.txt) 及离线启动排查脚本 诊断.bat。"
+  "version": "4.0.9",
+  "releasedAt": "2026-12-10T07:00:05.183Z",
+  "patchFileName": "Avelo-Pro-4.0.9.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.9/Avelo-Pro-4.0.9.avelo-patch",
+  "sha256": "fbe539177eb65d6e76f4ddd87964d5307fc24fa3fe0f5b220ff91d36c4162adf",
+  "archiveSha256": "ea9274976dbe0c7df16ca52fcf352df4f4c29a74dfeabaec121bc694df806d0f",
+  "signature": "aDkmW4WST61uYVi6mTSHbtupkNbCnVFkoIMmLyMofJ105j0Zht4ZkNVcJG5BTWxn_OKt2rGt7FTyOejKlJcrDA",
+  "fileCount": 206,
+  "notes": "v4.0.9：1. 顶栏「风格与技能」默认首屏升级为「风格与模板」，并整合为「风格与模板 / 预设提示词 / 专家技能（含全部/创建/收藏）」三大核心页签；2. 预设提示词库全面打通旧 / 斜杠面板 36 条分镜与官方预设，支持自定义分类创建与跨画布实时同步；3. 优化 JCT600 中灰暖炭亚麻材质结构锁与 3D 人物躺床贴合稳定性。"
 }
