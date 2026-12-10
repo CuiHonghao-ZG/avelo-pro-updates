@@ -1,11 +1,11 @@
 {
-  "version": "4.0.9",
-  "releasedAt": "2026-12-10T07:00:05.183Z",
-  "patchFileName": "Avelo-Pro-4.0.9.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.9/Avelo-Pro-4.0.9.avelo-patch",
-  "sha256": "fbe539177eb65d6e76f4ddd87964d5307fc24fa3fe0f5b220ff91d36c4162adf",
-  "archiveSha256": "ea9274976dbe0c7df16ca52fcf352df4f4c29a74dfeabaec121bc694df806d0f",
-  "signature": "aDkmW4WST61uYVi6mTSHbtupkNbCnVFkoIMmLyMofJ105j0Zht4ZkNVcJG5BTWxn_OKt2rGt7FTyOejKlJcrDA",
-  "fileCount": 206,
-  "notes": "v4.0.9：1. 顶栏「风格与技能」默认首屏升级为「风格与模板」，并整合为「风格与模板 / 预设提示词 / 专家技能（含全部/创建/收藏）」三大核心页签；2. 预设提示词库全面打通旧 / 斜杠面板 36 条分镜与官方预设，支持自定义分类创建与跨画布实时同步；3. 优化 JCT600 中灰暖炭亚麻材质结构锁与 3D 人物躺床贴合稳定性。"
+  "version": "4.0.10",
+  "releasedAt": "2026-12-10T07:31:45.105Z",
+  "patchFileName": "Avelo-Pro-4.0.10.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.10.avelo-patch",
+  "sha256": "3b3d71b761296c1177425674e3edefcccef81888111ed499004bed421f8d5b99",
+  "archiveSha256": "eba24c5bc32af211b8ea7ec067a8d65d14d094c86772193cc39754f183386ac9",
+  "signature": "cd403hmKHNlyEn0eNGSFoa0F1MTx6VgJWTKjhEwY0yuab8q8GkLvSem2q10F2a084ir6damgJqQAgA6bQbtSBg",
+  "fileCount": 134,
+  "notes": "v4.0.10：1. 生图与生成视频提示词输入框升级为默认 2 行、随内容自适应长高至 5 行，超过 5 行自动出现右侧滚动条；2. 主安装包与产品套件三维模型永久解耦瘦身至 189.7 MB。"
 }
