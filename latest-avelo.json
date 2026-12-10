@@ -1,11 +1,11 @@
 {
-  "version": "4.0.3",
-  "releasedAt": "2026-12-10T01:38:39.210Z",
-  "patchFileName": "Avelo-Pro-4.0.3.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.3/Avelo-Pro-4.0.3.avelo-patch",
-  "sha256": "efc52fbfb91e59faff1c0a4c3efc2961b57006431013c324121cadc2d9251e71",
-  "archiveSha256": "9a28ee8b19927b12c8d1bfe35909938817f098a71917acab91216ba831e6d4a2",
-  "signature": "jmmNKmqROn9_YLl0VCPhKGzResWF0SOwAPeMLYQwC5CRlYPUhxL6ef7Tm2J8imbtPBHtfGCRO9R_WItrtEv0AA",
-  "fileCount": 186,
-  "notes": "Avelo Pro v4.0.3 官方签名热更新包"
+  "version": "4.0.4",
+  "releasedAt": "2026-12-10T02:41:12.170Z",
+  "patchFileName": "Avelo-Pro-4.0.4.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.4/Avelo-Pro-4.0.4.avelo-patch",
+  "sha256": "acc091d646b4df946ff7550e8ba0c9c1c63c9e87f0e5e56aa92ceb1279fc22af",
+  "archiveSha256": "7a8ed42380931bc08e6bda3068b770b8a6d88d272ece8c215dc3b87b9e1b749f",
+  "signature": "tCIh6CH061aGCNJ8l6O75zIuSoyYCpVtHLnCO-O0r0_D9tJYqx_JMTn7FdNio-UppZ1cEyDVpetzaVULmrS7Bg",
+  "fileCount": 194,
+  "notes": "Avelo Pro v4.0.4 官方签名热更新包"
 }
