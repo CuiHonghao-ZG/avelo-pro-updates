@@ -1,11 +1,11 @@
 {
-  "version": "4.0.15",
-  "releasedAt": "2026-12-10T10:42:12.366Z",
-  "patchFileName": "Avelo-Pro-4.0.15.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.15.avelo-patch",
-  "sha256": "49bb185d96e199fae564facea4631d8de7d248ffe162917bf175bd6f0ace5942",
-  "archiveSha256": "87ba3b4dfbd087770b9a38f4cc6b15a69c0478ca34183cdbbc675ccafac52aa7",
-  "signature": "hE39-EpVdou1jFfDLTfqKs4jIagM3u1a7Ft7oAlCgV4ck5n4a5Miq158oOFibKwKEB04EZP5Beo3X4ovMCk3DQ",
-  "fileCount": 139,
-  "notes": "1. 双 3D 台新增 3ds Max 级「相机垂直（两点透视）」开关（默认关闭）；2. 3D 产品台全屏升级右侧贴边检视侧栏并修复型号菜单左半边裁切；3. 会话生图放大预览极简化并支持 Windows 原生右键复制/另存为与点击空白关闭；4. GLB 模型库精简去杂字并补齐框选、右键管理及 3D 产品台/预演台快捷入口；5. 顶栏精简为「设置」，乔楚画室设为默认主端口、APIPod 为备用端口并重构网络与诊断看板。"
+  "version": "4.0.16",
+  "releasedAt": "2026-12-10T10:58:35.295Z",
+  "patchFileName": "Avelo-Pro-4.0.16.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.16.avelo-patch",
+  "sha256": "7b87dc14e7ee3ef74c3650d2d513a5cdfbcfd086dd0180bf06ad7c912d9c4061",
+  "archiveSha256": "7df964be55088913b2600488672680197ef54acff9be7fceda3b7cbaaacb829c",
+  "signature": "W-53iYnFt_-ziIUqMaHg3N1ky3KwIVPNPDbsEccDaXf_Dd6RG3kc5mPlgQTDGUlfRYNyBAEEppdvYgNvRjH_DQ",
+  "fileCount": 136,
+  "notes": "1. 3D 产品台相机距离放宽至 200m（支持滑杆平滑调节与直接手填米数，适配 135mm/200mm 长焦）；2. 升级双层高反差三分构图辅助线与黄金交点准星；3. 移除 3D 产品台顶栏冗余导出包/导入包按钮，并修复全屏右侧栏「人物」页多角色卡片挤压；4. 会话生图大图与小图右键新增「复制图片 (Ctrl+C)」菜单，并彻底消除底层项目页底部批量横条穿透。"
 }
