@@ -1,11 +1,11 @@
 {
-  "version": "4.0.10",
-  "releasedAt": "2026-12-10T07:31:45.105Z",
-  "patchFileName": "Avelo-Pro-4.0.10.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.10.avelo-patch",
-  "sha256": "3b3d71b761296c1177425674e3edefcccef81888111ed499004bed421f8d5b99",
-  "archiveSha256": "eba24c5bc32af211b8ea7ec067a8d65d14d094c86772193cc39754f183386ac9",
-  "signature": "cd403hmKHNlyEn0eNGSFoa0F1MTx6VgJWTKjhEwY0yuab8q8GkLvSem2q10F2a084ir6damgJqQAgA6bQbtSBg",
-  "fileCount": 134,
-  "notes": "v4.0.10：1. 生图与生成视频提示词输入框升级为默认 2 行、随内容自适应长高至 5 行，超过 5 行自动出现右侧滚动条；2. 主安装包与产品套件三维模型永久解耦瘦身至 189.7 MB。"
+  "version": "4.0.11",
+  "releasedAt": "2026-12-10T08:26:07.502Z",
+  "patchFileName": "Avelo-Pro-4.0.11.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.11.avelo-patch",
+  "sha256": "eef3cadf72f5e37eb072959a4285a476a947cc89ddd71bbeddba41cb12c71074",
+  "archiveSha256": "b53f75e800e61ccdf12ed8a90e3f9bbbdbb39e26f834cff5a3214728bf7f6242",
+  "signature": "3dxE92GOouKwSpc368NNhdMJ1fOz42K5B6DiV4AvPl0lm9U7zUppwwD0VA7TMLDdkEpDrntO6kF80NyKQkZWCQ",
+  "fileCount": 116,
+  "notes": "v4.0.11：1. 会话生图全面升级（单行提示词折叠+使用提示词/引用参数双胶囊、真实像素尺寸回显、单图5键栏、红心收藏、跨组多选与底部批量操作栏、左侧生成/素材库/资产/收藏四合一抽屉、底部输入框Ctrl+V贴图/AI润色/机位灵感/功能预设）；2. 新增图5同款全屏看图与左侧13项原地AI精修工作台（扩图/裁剪/多角度/姿势裂变/全景图/放大/快速切分/高清/打光/产品精修/翻译图片/去背景/去水印）；3. 修复APIPod (api.apipod.ai/v1) 67位密钥自动归位与Nano Banana 3 (8K/超分/抠图)及Seedream 5.5双通道兼容。"
 }
