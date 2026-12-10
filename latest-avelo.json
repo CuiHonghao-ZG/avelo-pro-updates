@@ -1,11 +1,11 @@
 {
-  "version": "4.0.13",
-  "releasedAt": "2026-12-10T09:15:31.929Z",
-  "patchFileName": "Avelo-Pro-4.0.13.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.13.avelo-patch",
-  "sha256": "87705b724c05c508c2b99afb6bd07fabd26948345b207c62f3260041c2f6b4a9",
-  "archiveSha256": "d7c9a9112dc5674e00073dd28bddfa5897a46f5f4fe8d7d32bd9c580b1e89865",
-  "signature": "6Zi6r4K5AehhFjrG1qIlgnxgoU3gM8ehOZzcCf6GSXoKlkp1htYuUQ_zW122xgS8SbUcPYne0Ib-LeRBYreVBA",
-  "fileCount": 130,
-  "notes": "v4.0.13: 修复产品台官方GLB残留与导入热同步(严格保留用户自导模型)、全屏右侧悬浮排版与零跳动锁视角、对齐TapNow #0e0e0e深黑点阵底色"
+  "version": "4.0.14",
+  "releasedAt": "2026-12-10T09:47:26.538Z",
+  "patchFileName": "Avelo-Pro-4.0.14.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.14.avelo-patch",
+  "sha256": "9b9cec0e18b49d4ee10697addb6f89677e453da6cd3ef25dc57bc86daa4e2fe9",
+  "archiveSha256": "bfe9afd3e7c69b8d7582f5f1826feccdb56ec952e2231853c7fc67cf781c9a59",
+  "signature": "K5oJvUyrEBkXq_Tx_7aTO0nLRSt20orrgh0fNWhrbQvjFD7QlRxGrQfigJwhNwqSPHKj7BPGAX2y19X3OWt-Bg",
+  "fileCount": 131,
+  "notes": "v4.0.14: 资产中心新增全局统一「GLB 模型库」(SHA-256去重零复制)，产品套件、3D产品台与3D导演台统一纯引用调用"
 }
