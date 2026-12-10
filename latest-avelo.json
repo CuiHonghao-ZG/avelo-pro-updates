@@ -1,11 +1,11 @@
 {
-  "version": "4.0.6",
-  "releasedAt": "2026-12-10T03:46:29.681Z",
-  "patchFileName": "Avelo-Pro-4.0.6.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.6/Avelo-Pro-4.0.6.avelo-patch",
-  "sha256": "7e5b2295d71f09c3252fd1534decaf3711762eeb673c1a710dd2d1c9bc014f86",
-  "archiveSha256": "659813da4967edb93da3167570c984daeae6afb99611662bd8076e9a69e7f91b",
-  "signature": "ZvzrUo6KwnwCfPP5TVVJjbynwYgz2u6n4-vsVIChQVTkFJzqDhw5GcDeMpgSWx19PXL8RGJfWsux-qWlEeQPBQ",
+  "version": "4.0.7",
+  "releasedAt": "2026-12-10T03:55:17.230Z",
+  "patchFileName": "Avelo-Pro-4.0.7.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.7/Avelo-Pro-4.0.7.avelo-patch",
+  "sha256": "9b7d9cf901a0987e1a2b1d37422993f0b20da69b98a5d3a7820eca5578cbfe80",
+  "archiveSha256": "f64b7cace5265c1c5d3151bc6b4eaac757cf4389b93c134f36a5dd65e204f932",
+  "signature": "YRDxFkrj8e5px4MWjWRu69hiXRFkcJb32T__1DGrPMJi8lUJvh9HQHVnsfkfNnL1A4lGXAWwaACqwswP8Y6dDA",
   "fileCount": 204,
-  "notes": "v4.0.6：1. 支持自由选择项目与生成资产存储位置，修改目录时自动迁移全部旧项目与历史生成资产；2. 解除内置床架 .glb 模型与内置产品套件删除限制，支持永久删除不复活。"
+  "notes": "v4.0.7：1. 会话生图左侧抽屉移除套件与收藏，改为与画布互通的收集箱（支持拖入/一键收集与整体打包下载 ZIP）；2. 顶部主导航按 首页→会话生图→项目→工作流→技能→资产 重新排序；3. 产品3D台全屏视口自适应铺满中间区域。"
 }
