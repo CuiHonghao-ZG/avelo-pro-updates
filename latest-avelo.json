@@ -1,11 +1,11 @@
 {
-  "version": "4.0.19",
-  "releasedAt": "2026-12-10T13:22:03.796Z",
-  "patchFileName": "Avelo-Pro-4.0.19.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.19.avelo-patch",
-  "sha256": "f0b1b4574e80c84764088e72572e04e115a4ef7eaf0bcb82e3e7bbd23c9daaad",
-  "archiveSha256": "5c95fe7b24ea24d1f70844714f36688c767c196d2ae1fc8f1bb27ea2711dfa8d",
-  "signature": "gPXWIqXDr6D7poSqIFUFL6sWvoSfzo5Njm8gU-tI4_9VPBjzbrPD6B22dsdW1MbwdVYXfw3uR05i9T8_ySg1Dw",
+  "version": "4.0.20",
+  "releasedAt": "2026-12-10T14:29:32.192Z",
+  "patchFileName": "Avelo-Pro-4.0.20.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.20.avelo-patch",
+  "sha256": "62b720c094623c890bd2151ff3d2fa02a7ada3eab44d4d66b9262e6b3be6c567",
+  "archiveSha256": "7c9806d9659f512f3b00472cfa4e423d48c53a4eeadedfd1aeb6fac27b3be333",
+  "signature": "xe6zkGstVtrSHqSezdpIRe6u1EnJ64xOQJJ03Sz6q_Gdg1zCgPCTenEZB6YQY0XkUC48rFCc7karcQiQ4CzmDg",
   "fileCount": 137,
-  "notes": "打通画布风格弹窗与顶栏风格与模板广场双向实时同步（自建/导入、星标收藏、最近使用、参考垫图），清除广场重复旧卡并补齐18款影视风格"
+  "notes": "1. 锁定画布风格/配色/构图面板固定高度，切换页签不再上下跳动；移除画布内新建风格入口，统一在外部 4 步工坊训练\n2. 外部 4 步工坊与「我的创建」新增全员「发布」按钮，点击自动上传至飞书精选投稿中心，待提炼后热更新下发进全员「麒麟精选」\n3. 升级 4 步工坊发布前真实自测台（支持 1K/2K/4K、1/2/4 张多图及点击全黑大图审片）"
 }
