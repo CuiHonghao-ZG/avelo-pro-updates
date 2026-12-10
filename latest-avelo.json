@@ -1,11 +1,11 @@
 {
-  "version": "4.0.7",
-  "releasedAt": "2026-12-10T03:55:17.230Z",
-  "patchFileName": "Avelo-Pro-4.0.7.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.7/Avelo-Pro-4.0.7.avelo-patch",
-  "sha256": "9b7d9cf901a0987e1a2b1d37422993f0b20da69b98a5d3a7820eca5578cbfe80",
-  "archiveSha256": "f64b7cace5265c1c5d3151bc6b4eaac757cf4389b93c134f36a5dd65e204f932",
-  "signature": "YRDxFkrj8e5px4MWjWRu69hiXRFkcJb32T__1DGrPMJi8lUJvh9HQHVnsfkfNnL1A4lGXAWwaACqwswP8Y6dDA",
-  "fileCount": 204,
-  "notes": "v4.0.7：1. 会话生图左侧抽屉移除套件与收藏，改为与画布互通的收集箱（支持拖入/一键收集与整体打包下载 ZIP）；2. 顶部主导航按 首页→会话生图→项目→工作流→技能→资产 重新排序；3. 产品3D台全屏视口自适应铺满中间区域。"
+  "version": "4.0.8",
+  "releasedAt": "2026-12-10T04:04:27.028Z",
+  "patchFileName": "Avelo-Pro-4.0.8.avelo-patch",
+  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.0.8/Avelo-Pro-4.0.8.avelo-patch",
+  "sha256": "2d45eab00c48ab3ca88707fc1e838996ed178e77ab125421db8de44a1d7a8810",
+  "archiveSha256": "a8c6d17cb3511d296892ade796cef347133647e71effffd9ed6f63c03253b562",
+  "signature": "txIOLj5FXn8JcJZtLTY7ulKyy_bja4C569ec7JD-hvkUr7W4ElJOGyFlzLJTeCTEKt-QjAHgAD1Ld6-TehBEDg",
+  "fileCount": 207,
+  "notes": "v4.0.8：1. 补齐乔楚画室 Nano Banana 3 全通道模型（香蕉特价 ¥0.08/次 + 香蕉稳定 1K/2K/4K/8K 及最高 14 张参考图支持）；2. 新增软件内五维一键故障诊断与脱敏报告导出 (.txt) 及离线启动排查脚本 诊断.bat。"
 }
