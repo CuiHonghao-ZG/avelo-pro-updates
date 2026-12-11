@@ -1,11 +1,11 @@
 {
-  "version": "4.0.21",
-  "releasedAt": "2026-12-10T16:47:13.113Z",
-  "patchFileName": "Avelo-Pro-4.0.21.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.21.avelo-patch",
-  "sha256": "93212786bd63cb3bcf39c26ce0e6360453ca1a08b044aa9d68cc5999a50f439b",
-  "archiveSha256": "c4bc58050bb1f356c83a6a6786c0fe3f8ca5768db506611c525d617030611058",
-  "signature": "2dKfOSy-DaAClW41v9OqY6Zu5rsaCGR3gq0spbBpgzSVtJIC0FmikYb8CVl7UH_Tr25jUHSsg2AME_5mIlgFBQ",
+  "version": "4.0.22",
+  "releasedAt": "2026-12-11T02:08:21.847Z",
+  "patchFileName": "Avelo-Pro-4.0.22.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.22.avelo-patch",
+  "sha256": "0f5928b6ed212eb12bb9b653bae8d91506f5c9d5df565993a2cd1641d0fb63c6",
+  "archiveSha256": "0d107784967f14db8e892154dccd9d308805293319bee02fa755ab7f75fae4f2",
+  "signature": "fhYJvPfUX8w8RcaeDr-bZ8JNrqYPCw8aAYQF-o44N0-EfPeliTwD9emzURyReb25sda0SSNgbwqZCJnstIVdCw",
   "fileCount": 137,
-  "notes": "1. 画布 Agent 节点与技能面板 1:1 升级（默认标题 Agent 并随切换/移除技能自动同步，支持 / 唤起技能、运行后生成调用演示、重新开始确认弹窗）；2. 文本节点升级（顶栏标色/字号/下载、底部文本生成面板、TipTap 富文本编辑弹窗及全屏顶栏避让修复）；3. 右下角对话胶囊与输入框发光呼吸灯及全画布 rounded-2xl 大圆角统一"
+  "notes": "1. 彻底取消生图卡顶栏「历史记录 N/10」拆卡覆盖逻辑：同一张生图卡无论选多张、零等待连点，还是等跑完后再点生成（1张分次抽卡），所有图片一律永久叠入当前卡片的扇形多图堆叠，点击即可原地展开为宫格、双击进入左侧 1/N 全黑详情面板\n2. 自动无损合并此前已被拆入「历史记录」的图片回同一扇形堆叠卡"
 }
