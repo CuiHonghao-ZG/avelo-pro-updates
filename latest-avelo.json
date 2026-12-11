@@ -1,11 +1,11 @@
 {
-  "version": "4.0.23",
-  "releasedAt": "2026-12-11T05:49:28.546Z",
-  "patchFileName": "Avelo-Pro-4.0.23.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.23.avelo-patch",
-  "sha256": "c79b7e099b2a0a4ec3b63d736c87707951050bbdd48825054516cce1f89c57a7",
-  "archiveSha256": "c752cf73a3890721905760db17c7f3dcbb5e32685c82770fcabe0d764a7c090b",
-  "signature": "GSIt7oySfdhRnaRaak3aPLHtAnX53YhLje2lTY9QXromBAxPfqjOzy0tzv2qMOuAWSJkwvJfAKxcghzapmmPAQ",
+  "version": "4.0.24",
+  "releasedAt": "2026-12-11T05:53:32.380Z",
+  "patchFileName": "Avelo-Pro-4.0.24.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.24.avelo-patch",
+  "sha256": "0f293e22d90fd80a79d252bd98fc351fc61a9a4149387ea27a8aca3a866ad618",
+  "archiveSha256": "0b5d0490dfc56d9a60c3713455b4bcc7f8d4f919aa3f0e920cf42ad25387c1e7",
+  "signature": "1mdPBzOopYCLXpbU3Yq1q-EqD0TWamn5PS1YySyCOG4h__C4mS_0OzzGbsw-0GJ2ryjhEddRgu-3yQlSzgIjBg",
   "fileCount": 137,
-  "notes": "Agent 界面升级：月光白 Avelo 机器人与全新动效、对话胶囊蓝紫内光、Agent 卡片执行中流光边框、技能编排面板配色与工具栏精修；图像节点生成中可展开堆叠，去掉黄色提示"
+  "notes": "修复 Agent 卡片选中态白边：改为柔和单层描边，卡片内部去掉多余边框与底色，状态行加细分隔线"
 }

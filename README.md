@@ -1,5 +1,5 @@
 # Avelo PRO Official Hot-Patch Channel
 
-Latest signed release: **v4.0.23**
+Latest signed release: **v4.0.24**
 
 > Binary Ed25519-signed `.avelo-patch` delta bundles only. Verified client-side before activation.
