@@ -1,11 +1,11 @@
 {
-  "version": "4.0.25",
-  "releasedAt": "2026-12-11T06:04:44.828Z",
-  "patchFileName": "Avelo-Pro-4.0.25.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.25.avelo-patch",
-  "sha256": "2507071092d7a1718cddfd07e41cf1a4539d57f0d58ffa98dffc03a1cb4aa676",
-  "archiveSha256": "cb7743000c9bf9cb68af998e768ac2412838534c19c62519966ab8bfc376a22e",
-  "signature": "tm-0M5BeVJZRIOPr40OwNUX8fmn1uCdABV6WkArUK_UTGWFJHUt2dch5ieCWsZoUgG-vb1AgdHl1nX9lzahzDw",
-  "fileCount": 139,
-  "notes": "Agent 卡片底色统一为 #1C1C1C、添加节点面板 Agent 图标升级为 Avelo 机器人；会话生图输入框新增蓝紫呼吸发光边框与打字机提示动效；移除生图结果卡右下角图生视频按钮"
+  "version": "4.0.26",
+  "releasedAt": "2026-12-11T11:14:09.384Z",
+  "patchFileName": "Avelo-Pro-4.0.26.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.26.avelo-patch",
+  "sha256": "6e920fd3b5900ed504ddd90a50855eb4ee01e26f2985f70229b1d80a081d6eea",
+  "archiveSha256": "afac8adf7379a4f52a7141d87d4180a74915a53b6878cbcc77c761a8419d9b09",
+  "signature": "r00yFBJKi2Ow_gjuNAHbbU2n9KdqrQBn3PJjBGwxl5oKWURur67dj_ntz_wi8_oyWVuH93XHj0pq7voPpvyUDA",
+  "fileCount": 1273,
+  "notes": "1. 新增「麒麟精选」Sweetnight V4.5（含3张示例封面与完整使用说明）并升级德系精工V4；2. 风格制作工坊第2步重构为会话生图测试台，全4步统一居中对齐与防误关保护；3. 新增风格与模板详情面板（双图例图画廊+使用说明）；4. 会话生图多图改平铺、参考图右上角关闭并支持双击放大；5. 风格/工作流/提示词广场全面支持框选多选与右键管理菜单。"
 }
