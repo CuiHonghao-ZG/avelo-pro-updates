@@ -1,11 +1,11 @@
 {
-  "version": "4.0.24",
-  "releasedAt": "2026-12-11T05:53:32.380Z",
-  "patchFileName": "Avelo-Pro-4.0.24.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.24.avelo-patch",
-  "sha256": "0f293e22d90fd80a79d252bd98fc351fc61a9a4149387ea27a8aca3a866ad618",
-  "archiveSha256": "0b5d0490dfc56d9a60c3713455b4bcc7f8d4f919aa3f0e920cf42ad25387c1e7",
-  "signature": "1mdPBzOopYCLXpbU3Yq1q-EqD0TWamn5PS1YySyCOG4h__C4mS_0OzzGbsw-0GJ2ryjhEddRgu-3yQlSzgIjBg",
-  "fileCount": 137,
-  "notes": "修复 Agent 卡片选中态白边：改为柔和单层描边，卡片内部去掉多余边框与底色，状态行加细分隔线"
+  "version": "4.0.25",
+  "releasedAt": "2026-12-11T06:04:44.828Z",
+  "patchFileName": "Avelo-Pro-4.0.25.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.25.avelo-patch",
+  "sha256": "2507071092d7a1718cddfd07e41cf1a4539d57f0d58ffa98dffc03a1cb4aa676",
+  "archiveSha256": "cb7743000c9bf9cb68af998e768ac2412838534c19c62519966ab8bfc376a22e",
+  "signature": "tm-0M5BeVJZRIOPr40OwNUX8fmn1uCdABV6WkArUK_UTGWFJHUt2dch5ieCWsZoUgG-vb1AgdHl1nX9lzahzDw",
+  "fileCount": 139,
+  "notes": "Agent 卡片底色统一为 #1C1C1C、添加节点面板 Agent 图标升级为 Avelo 机器人；会话生图输入框新增蓝紫呼吸发光边框与打字机提示动效；移除生图结果卡右下角图生视频按钮"
 }
