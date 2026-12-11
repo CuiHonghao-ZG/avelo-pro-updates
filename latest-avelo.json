@@ -1,11 +1,11 @@
 {
-  "version": "4.0.22",
-  "releasedAt": "2026-12-11T02:08:21.847Z",
-  "patchFileName": "Avelo-Pro-4.0.22.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.22.avelo-patch",
-  "sha256": "0f5928b6ed212eb12bb9b653bae8d91506f5c9d5df565993a2cd1641d0fb63c6",
-  "archiveSha256": "0d107784967f14db8e892154dccd9d308805293319bee02fa755ab7f75fae4f2",
-  "signature": "fhYJvPfUX8w8RcaeDr-bZ8JNrqYPCw8aAYQF-o44N0-EfPeliTwD9emzURyReb25sda0SSNgbwqZCJnstIVdCw",
+  "version": "4.0.23",
+  "releasedAt": "2026-12-11T05:49:28.546Z",
+  "patchFileName": "Avelo-Pro-4.0.23.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.23.avelo-patch",
+  "sha256": "c79b7e099b2a0a4ec3b63d736c87707951050bbdd48825054516cce1f89c57a7",
+  "archiveSha256": "c752cf73a3890721905760db17c7f3dcbb5e32685c82770fcabe0d764a7c090b",
+  "signature": "GSIt7oySfdhRnaRaak3aPLHtAnX53YhLje2lTY9QXromBAxPfqjOzy0tzv2qMOuAWSJkwvJfAKxcghzapmmPAQ",
   "fileCount": 137,
-  "notes": "1. 彻底取消生图卡顶栏「历史记录 N/10」拆卡覆盖逻辑：同一张生图卡无论选多张、零等待连点，还是等跑完后再点生成（1张分次抽卡），所有图片一律永久叠入当前卡片的扇形多图堆叠，点击即可原地展开为宫格、双击进入左侧 1/N 全黑详情面板\n2. 自动无损合并此前已被拆入「历史记录」的图片回同一扇形堆叠卡"
+  "notes": "Agent 界面升级：月光白 Avelo 机器人与全新动效、对话胶囊蓝紫内光、Agent 卡片执行中流光边框、技能编排面板配色与工具栏精修；图像节点生成中可展开堆叠，去掉黄色提示"
 }
