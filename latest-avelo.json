@@ -1,11 +1,11 @@
 {
-  "version": "4.0.26",
-  "releasedAt": "2026-12-11T11:14:09.384Z",
-  "patchFileName": "Avelo-Pro-4.0.26.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.26.avelo-patch",
-  "sha256": "6e920fd3b5900ed504ddd90a50855eb4ee01e26f2985f70229b1d80a081d6eea",
-  "archiveSha256": "afac8adf7379a4f52a7141d87d4180a74915a53b6878cbcc77c761a8419d9b09",
-  "signature": "r00yFBJKi2Ow_gjuNAHbbU2n9KdqrQBn3PJjBGwxl5oKWURur67dj_ntz_wi8_oyWVuH93XHj0pq7voPpvyUDA",
-  "fileCount": 1273,
-  "notes": "1. 新增「麒麟精选」Sweetnight V4.5（含3张示例封面与完整使用说明）并升级德系精工V4；2. 风格制作工坊第2步重构为会话生图测试台，全4步统一居中对齐与防误关保护；3. 新增风格与模板详情面板（双图例图画廊+使用说明）；4. 会话生图多图改平铺、参考图右上角关闭并支持双击放大；5. 风格/工作流/提示词广场全面支持框选多选与右键管理菜单。"
+  "version": "4.0.27",
+  "releasedAt": "2026-12-12T09:07:56.256Z",
+  "patchFileName": "Avelo-Pro-4.0.27.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.27.avelo-patch",
+  "sha256": "19e9a71b6946cbe00aeeeab9556864e4dfa2b3244c7d99be0df50cd8ca9cb0f1",
+  "archiveSha256": "b2b12fd1da981a20a589c03601437bb22fbde09f27b120bc0a61ac9ad0ce9958",
+  "signature": "NFu2JbvXfOs6UFciR-r0sjgl28ykOtYW5knjhZlvoyn6hS0cmXADJxQRxAgsWL3p8EZBnlkKtdCYekDzclKiAg",
+  "fileCount": 241,
+  "notes": "1. 批量堆叠节点全新升级为极简「文件夹」外观（与 Agent 卡片同色系、内凹缩略图拼贴，与生图多张扇形叠放彻底区分）；2. 全界面文案与新建菜单、多选栏、批量运行弹窗统一更名为「文件夹」；3. 保留生图多张扇形叠放与原地展开，空文件夹点击或拖入即可直接添加素材。"
 }
