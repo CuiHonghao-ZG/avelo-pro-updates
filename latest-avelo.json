@@ -1,11 +1,11 @@
 {
-  "version": "4.0.33",
-  "releasedAt": "2026-12-15T05:39:19.085Z",
-  "patchFileName": "Avelo-Pro-4.0.33.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.33.avelo-patch",
-  "sha256": "4cf5b37986f6f656564e9f9cb0e2fb9850d7e9a41ae226bb4689a321f8795220",
-  "archiveSha256": "3af1328986196d36ae0c3f123dbc9eb9ab10278fabb8a07a51e5ef124aa18cfa",
-  "signature": "h-gqfBWql8t25BG0E2PjmFatT8iD-HppP5y87grS1sK55qRFboNpPZp7LzQ2XwjlbxhTu2kQt7A5f2eARdhEAg",
-  "fileCount": 179,
-  "notes": "1. 修复文本/提示词卡片、生图与视频控制台提示词框及各内部滚动容器滑到底部或顶部时误触发画布缩小/放大的 Bug（对齐 LibTV 滚动边界严格锁定不外溢）；2. 对齐 LibTV 原版：文本、生图、视频下方悬浮控制台在全缩放倍率下永远固定屏幕尺寸常驻显示，不再随倍率切换收起或放大缩小，并修正文本卡圆角内滚动条边界裁剪。"
+  "version": "4.0.34",
+  "releasedAt": "2026-12-15T06:10:42.210Z",
+  "patchFileName": "Avelo-Pro-4.0.34.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.34.avelo-patch",
+  "sha256": "589f23d388ea7403883090d20b7bc53094f86872b9a9b3f1d55737dcf84317c3",
+  "archiveSha256": "286af7b40842a6d8ff300455a302269489e93a655247075beeb9cbb022e3733b",
+  "signature": "r6YEy9dPg9lsMiwz0Y4X5Wuf3BQAr23gxngoxyfvsOoDq7h9jMGMHXOCtoFGqnqY57nmt1npEuIGpLOrPStHCw",
+  "fileCount": 186,
+  "notes": "1. 将生图、视频、文本、3D产品台与Agent的悬浮控制台彻底脱离画布缩放层（Portal 挂载至独立 1:1 屏幕像素浮层，0 scale 零反向缩放抖动），滚轮任意缩放画布时控制台物理锁死初始大小绝不放大缩小；2. 修复图片卡片外框自适应边缘贴合问题（如 1182×1328 竖图/拼图自动贴合四边无黑边，自动清除错配的 16:9 锁定黑边框）。"
 }
