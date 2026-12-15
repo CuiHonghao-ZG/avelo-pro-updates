@@ -1,11 +1,11 @@
 {
-  "version": "4.0.28",
-  "releasedAt": "2026-12-15T02:13:02.450Z",
-  "patchFileName": "Avelo-Pro-4.0.28.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.28.avelo-patch",
-  "sha256": "adda1e3b0cd978808af59e6b5ffaeb497cff3697cdee58599f27af0ea465e018",
-  "archiveSha256": "2388610d36c917b50952f1b1293bc88a1a0fb0d6d8a2b6573b5adf3aec0e6c7f",
-  "signature": "wRREJriX3vuhZCM40raN58O3oGEhJYO5qrsnhjJ7mquZaFrf3H9VIkk0dQryFMXnSc9s8uTxu9-opcGktFMgAA",
-  "fileCount": 1315,
-  "notes": "1. 生成器素材引用升级：图像/视频提示词支持行内标签、悬停预览、逐处原位切换与双击定位返回，缩放画布保持面板尺寸对齐；2. 双 3D 台新增 6 款记忆棉绗缝面料，修复电动床伸缩外管/底盒五金材质及冷启动自动载入；3. 新增密集连线防误触剪断、同场景九机位宫格建卡与可撤销切分、3D 白模接入多参考视频与 APIPod 备用通道；4. 上线方案构思 Brief Studio、飞书视觉提单拆卡、18 条官方提示词校准及外部 Agent 分页/有序分镜参考。"
+  "version": "4.0.29",
+  "releasedAt": "2026-12-15T02:43:27.386Z",
+  "patchFileName": "Avelo-Pro-4.0.29.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.29.avelo-patch",
+  "sha256": "85c85369912b48d06533e17627d11ce60ac11a2d9211e22bf46199d357d5c6a8",
+  "archiveSha256": "6f8343330c30f51cf2a231ee54c691486bc0371136c6064806750ff17eb405ff",
+  "signature": "eJVhjuPUv8RQLGJyCwiEy8bSqi65lxRmxjgs-hzy0ko3arF9BTM5RgIrgMlHchgKv0wc3fEynn-GkCzKQ8UBAg",
+  "fileCount": 179,
+  "notes": "1. 修复画布视口偶尔抖动抽搐问题（打开/切页自动对焦遇到滚轮或抓手操作立即让权、滚轮惯性与抓手拖拽/外部聚焦解耦及边界停滞熔断）；2. 消除从低倍率（如23%）放大到高倍率（如134%）跨过68%阈值时的闪屏与页面刷新感（新增跨视口 Blob 内存缓存与后台3并发离屏预解码无感切换，锁定原图真实分辨率角标不跳变）；3. 图片生成与视频生成（含首尾帧、全能多参考、展开弹窗及会话生图）全面支持长按/按住拖动参考图片、视频、音频及文案磁贴调整顺序并持久化保存。"
 }
