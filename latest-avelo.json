@@ -1,11 +1,11 @@
 {
-  "version": "4.0.29",
-  "releasedAt": "2026-12-15T02:43:27.386Z",
-  "patchFileName": "Avelo-Pro-4.0.29.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.29.avelo-patch",
-  "sha256": "85c85369912b48d06533e17627d11ce60ac11a2d9211e22bf46199d357d5c6a8",
-  "archiveSha256": "6f8343330c30f51cf2a231ee54c691486bc0371136c6064806750ff17eb405ff",
-  "signature": "eJVhjuPUv8RQLGJyCwiEy8bSqi65lxRmxjgs-hzy0ko3arF9BTM5RgIrgMlHchgKv0wc3fEynn-GkCzKQ8UBAg",
+  "version": "4.0.30",
+  "releasedAt": "2026-12-15T02:53:16.522Z",
+  "patchFileName": "Avelo-Pro-4.0.30.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.30.avelo-patch",
+  "sha256": "bb79433cd9973ae0b685c96489342141e7c5e26e1c740dc21d7127b9e309b087",
+  "archiveSha256": "b47f3917e80def985f6215ff3c6883921d5c8a3b2939e385fe3db50de57ef8fe",
+  "signature": "xOyYmHdYaIRHcUjRaTlT_6MvxzFg_dyeJR6iQ7PJrTQEB0NWrp2J-TQ5nZJa_3OqJ1fJ1CFB1l8osqTHVmhgAg",
   "fileCount": 179,
-  "notes": "1. 修复画布视口偶尔抖动抽搐问题（打开/切页自动对焦遇到滚轮或抓手操作立即让权、滚轮惯性与抓手拖拽/外部聚焦解耦及边界停滞熔断）；2. 消除从低倍率（如23%）放大到高倍率（如134%）跨过68%阈值时的闪屏与页面刷新感（新增跨视口 Blob 内存缓存与后台3并发离屏预解码无感切换，锁定原图真实分辨率角标不跳变）；3. 图片生成与视频生成（含首尾帧、全能多参考、展开弹窗及会话生图）全面支持长按/按住拖动参考图片、视频、音频及文案磁贴调整顺序并持久化保存。"
+  "notes": "1. 补齐 NanoBanana、GPT Image、Seedream 全系图像模型完整 10 种生图比例（1:1、2:3、3:4、4:5、9:16、21:9、3:2、4:3、5:4、16:9 + 原图比例 auto），生图出图参数升级为 5×2 微缩画幅网格；2. 3D 产品台与 3D 预演台（含摄像机面板与输出页签）同步补齐全部 10 种画幅比例，连线生图比例 1:1 互通。"
 }
