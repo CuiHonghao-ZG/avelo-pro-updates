@@ -1,11 +1,11 @@
 {
-  "version": "4.0.30",
-  "releasedAt": "2026-12-15T02:53:16.522Z",
-  "patchFileName": "Avelo-Pro-4.0.30.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.30.avelo-patch",
-  "sha256": "bb79433cd9973ae0b685c96489342141e7c5e26e1c740dc21d7127b9e309b087",
-  "archiveSha256": "b47f3917e80def985f6215ff3c6883921d5c8a3b2939e385fe3db50de57ef8fe",
-  "signature": "xOyYmHdYaIRHcUjRaTlT_6MvxzFg_dyeJR6iQ7PJrTQEB0NWrp2J-TQ5nZJa_3OqJ1fJ1CFB1l8osqTHVmhgAg",
+  "version": "4.0.31",
+  "releasedAt": "2026-12-15T03:29:02.553Z",
+  "patchFileName": "Avelo-Pro-4.0.31.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.31.avelo-patch",
+  "sha256": "40cfb2b1fe074303b44c4e62ebb6f5e1b94012474eb88cbd4f15d5f713aabc68",
+  "archiveSha256": "c85e9839ed3cd8ceaff045702c34c97cc821655ca197551ef861ab2eeaef57ea",
+  "signature": "8clAqTXLTFsYIyhYeOyRgT8439WC2q6Q5PfCj1q95L_qzkSi8Ce5RhAMlWHweIxj0ZCF4nTxNfiu0EFPUeakBg",
   "fileCount": 179,
-  "notes": "1. 补齐 NanoBanana、GPT Image、Seedream 全系图像模型完整 10 种生图比例（1:1、2:3、3:4、4:5、9:16、21:9、3:2、4:3、5:4、16:9 + 原图比例 auto），生图出图参数升级为 5×2 微缩画幅网格；2. 3D 产品台与 3D 预演台（含摄像机面板与输出页签）同步补齐全部 10 种画幅比例，连线生图比例 1:1 互通。"
+  "notes": "1. 修复多图堆叠与文件夹原地展开时的层叠遮挡问题，展开宫格始终置顶显示不被相邻卡片压住；2. 支持生图节点在生成中（含单张旧图+新并发、多图多并发连点）随时展开查看已有高清图片并同屏显示各并发任务进度，在控制台继续连点多并发生成不会自动收起展开宫格；3. 对标 LibTV 拖拽移动节点期间自动临时隐藏下方悬浮生成器面板。"
 }
