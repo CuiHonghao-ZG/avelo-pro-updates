@@ -1,11 +1,11 @@
 {
-  "version": "4.0.31",
-  "releasedAt": "2026-12-15T03:29:02.553Z",
-  "patchFileName": "Avelo-Pro-4.0.31.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.31.avelo-patch",
-  "sha256": "40cfb2b1fe074303b44c4e62ebb6f5e1b94012474eb88cbd4f15d5f713aabc68",
-  "archiveSha256": "c85e9839ed3cd8ceaff045702c34c97cc821655ca197551ef861ab2eeaef57ea",
-  "signature": "8clAqTXLTFsYIyhYeOyRgT8439WC2q6Q5PfCj1q95L_qzkSi8Ce5RhAMlWHweIxj0ZCF4nTxNfiu0EFPUeakBg",
-  "fileCount": 179,
-  "notes": "1. 修复多图堆叠与文件夹原地展开时的层叠遮挡问题，展开宫格始终置顶显示不被相邻卡片压住；2. 支持生图节点在生成中（含单张旧图+新并发、多图多并发连点）随时展开查看已有高清图片并同屏显示各并发任务进度，在控制台继续连点多并发生成不会自动收起展开宫格；3. 对标 LibTV 拖拽移动节点期间自动临时隐藏下方悬浮生成器面板。"
+  "version": "4.0.32",
+  "releasedAt": "2026-12-15T03:48:38.548Z",
+  "patchFileName": "Avelo-Pro-4.0.32.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.32.avelo-patch",
+  "sha256": "bc86ed2f97a371ed10b65a755027b5ffcd802a99f810ba28ff34b7e7bec37888",
+  "archiveSha256": "9915c11a25d2ca25ba0d49d19074e01d7b7414f67fe8df62b818af2cfc1fbd99",
+  "signature": "-SjPbCCboG4gqaS-OvvBAtowu-mrvzljoiGpwF-CedsupKQZlEaFXXGLfvt5V28KE0x-27JPzhba7F1BhuGaCA",
+  "fileCount": 178,
+  "notes": "1. 优化画布鸟瞰远景（缩放 <30%）体验：图像与视频节点在 <30% 鸟瞰视角下自动将底部大黑框控制台收起为轻巧「展开控制台」胶囊，彻底消除远景排布遮挡相邻卡片问题；2. 滚轮放大回 ≥30% 自动展开，鸟瞰视角下点「展开控制台」也可临时展开编辑（顶部附「收起控制台」胶囊，且双击引用标签聚焦再点「返回节点」自动保留展开态）。"
 }
