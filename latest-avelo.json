@@ -1,11 +1,11 @@
 {
-  "version": "4.0.32",
-  "releasedAt": "2026-12-15T03:48:38.548Z",
-  "patchFileName": "Avelo-Pro-4.0.32.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.32.avelo-patch",
-  "sha256": "bc86ed2f97a371ed10b65a755027b5ffcd802a99f810ba28ff34b7e7bec37888",
-  "archiveSha256": "9915c11a25d2ca25ba0d49d19074e01d7b7414f67fe8df62b818af2cfc1fbd99",
-  "signature": "-SjPbCCboG4gqaS-OvvBAtowu-mrvzljoiGpwF-CedsupKQZlEaFXXGLfvt5V28KE0x-27JPzhba7F1BhuGaCA",
-  "fileCount": 178,
-  "notes": "1. 优化画布鸟瞰远景（缩放 <30%）体验：图像与视频节点在 <30% 鸟瞰视角下自动将底部大黑框控制台收起为轻巧「展开控制台」胶囊，彻底消除远景排布遮挡相邻卡片问题；2. 滚轮放大回 ≥30% 自动展开，鸟瞰视角下点「展开控制台」也可临时展开编辑（顶部附「收起控制台」胶囊，且双击引用标签聚焦再点「返回节点」自动保留展开态）。"
+  "version": "4.0.33",
+  "releasedAt": "2026-12-15T05:39:19.085Z",
+  "patchFileName": "Avelo-Pro-4.0.33.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.33.avelo-patch",
+  "sha256": "4cf5b37986f6f656564e9f9cb0e2fb9850d7e9a41ae226bb4689a321f8795220",
+  "archiveSha256": "3af1328986196d36ae0c3f123dbc9eb9ab10278fabb8a07a51e5ef124aa18cfa",
+  "signature": "h-gqfBWql8t25BG0E2PjmFatT8iD-HppP5y87grS1sK55qRFboNpPZp7LzQ2XwjlbxhTu2kQt7A5f2eARdhEAg",
+  "fileCount": 179,
+  "notes": "1. 修复文本/提示词卡片、生图与视频控制台提示词框及各内部滚动容器滑到底部或顶部时误触发画布缩小/放大的 Bug（对齐 LibTV 滚动边界严格锁定不外溢）；2. 对齐 LibTV 原版：文本、生图、视频下方悬浮控制台在全缩放倍率下永远固定屏幕尺寸常驻显示，不再随倍率切换收起或放大缩小，并修正文本卡圆角内滚动条边界裁剪。"
 }
