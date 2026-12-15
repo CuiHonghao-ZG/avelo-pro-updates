@@ -1,11 +1,11 @@
 {
-  "version": "4.0.36",
-  "releasedAt": "2026-12-15T16:37:22.321Z",
-  "patchFileName": "Avelo-Pro-4.0.36.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.36.avelo-patch",
-  "sha256": "4abbb9723da2342184f2052b70b76115d81f7a48b2b909c4ca418797a1450214",
-  "archiveSha256": "a1ecc3d97bf1ddf975c17bd876f639afe797a772724f21ac4647a1c464e0fd9f",
-  "signature": "ws3N3i2109mZ-4A2wZ0JGKVZI6PR5HT3lXfXggFLnzgSTnm4doWu-E0bgszGRZbLXX0wv2TSSpanbkeScLMJAw",
+  "version": "4.0.37",
+  "releasedAt": "2026-12-15T16:55:54.597Z",
+  "patchFileName": "Avelo-Pro-4.0.37.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.37.avelo-patch",
+  "sha256": "9ce259bc1da000f601cb6c43730dace1475a7873069df3713f25f68e943f7f23",
+  "archiveSha256": "4afa0bd5c80a37e5c3af6fa38c464eb9b1b1e79877de7cba9c95523f5f0dbd25",
+  "signature": "rUmUGLP11elaEHL9Bq9N1UTziNYsis12BHEiVaAxpavNo7FvwPvhwiSMjqu_axvO93RPIR4q7FK6ECDr1exyDQ",
   "fileCount": 162,
-  "notes": "v4.0.36：重构前完整归档版（含近期全部在制改动、床垫素材清理）；新增 E2E 冒烟测试骨架与平台化重构路线图，功能无变化"
+  "notes": "v4.0.37：新用户默认使用自填 API Key 的云端模型（不再默认/静默走本机 Codex）；画布右键菜单、新建菜单、多选浮层优化"
 }
