@@ -1,11 +1,11 @@
 {
-  "version": "4.0.34",
-  "releasedAt": "2026-12-15T06:10:42.210Z",
-  "patchFileName": "Avelo-Pro-4.0.34.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.34.avelo-patch",
-  "sha256": "589f23d388ea7403883090d20b7bc53094f86872b9a9b3f1d55737dcf84317c3",
-  "archiveSha256": "286af7b40842a6d8ff300455a302269489e93a655247075beeb9cbb022e3733b",
-  "signature": "r6YEy9dPg9lsMiwz0Y4X5Wuf3BQAr23gxngoxyfvsOoDq7h9jMGMHXOCtoFGqnqY57nmt1npEuIGpLOrPStHCw",
+  "version": "4.0.35",
+  "releasedAt": "2026-12-15T06:17:25.744Z",
+  "patchFileName": "Avelo-Pro-4.0.35.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.35.avelo-patch",
+  "sha256": "a03a12a0f09c452f268bf35540205addf7104db40c71aae068896f31bc57fce5",
+  "archiveSha256": "9555901ca33ea466632f2298846014f065a71f738b0772e9e356465869f39880",
+  "signature": "wjRfDQKY4rD-sl1GRfS_LSfoaMIEhfqZpuJ7iBnNuqWznqBvShKkmFDItqpqNXecDUo9XUqoeSH-Ccq7h8rKBw",
   "fileCount": 186,
-  "notes": "1. 将生图、视频、文本、3D产品台与Agent的悬浮控制台彻底脱离画布缩放层（Portal 挂载至独立 1:1 屏幕像素浮层，0 scale 零反向缩放抖动），滚轮任意缩放画布时控制台物理锁死初始大小绝不放大缩小；2. 修复图片卡片外框自适应边缘贴合问题（如 1182×1328 竖图/拼图自动贴合四边无黑边，自动清除错配的 16:9 锁定黑边框）。"
+  "notes": "1. 生图、视频、文本、3D产品台与Agent的下方/侧边提示词控制台改为固定 100% 画布世界尺寸，滚轮缩放画布时与其他所有卡片同比例一起缩小/放大，缩到 14% 鸟瞰视角不再撑大挡住画布。"
 }
