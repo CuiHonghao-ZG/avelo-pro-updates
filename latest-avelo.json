@@ -1,11 +1,11 @@
 {
-  "version": "4.0.40",
-  "releasedAt": "2026-12-16T15:02:59.455Z",
-  "patchFileName": "Avelo-Pro-4.0.40.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.40.avelo-patch",
-  "sha256": "c67b849e34731905c12a85021f7ae581713b16938a43149eb3c17237368625c3",
-  "archiveSha256": "4b25292df16d17273ec53bf4c58fa1c0183df7b02082f0b9b1ad131f74f29131",
-  "signature": "3WOD_F6YjKz95K6NpzHhlzYf4DXMvaW3knUv_T2-8VqwaEsoS82x-waRC6UYwDa8djWCo6HromKeZkecNC2eCQ",
+  "version": "4.0.41",
+  "releasedAt": "2026-12-16T15:19:08.324Z",
+  "patchFileName": "Avelo-Pro-4.0.41.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.41.avelo-patch",
+  "sha256": "c9e3a42696e5dfd0a6a503f60020f3a4bfec4b5bc7c5a97d8eb1d82e2346b57a",
+  "archiveSha256": "9d9891785068865e761d808880e178c28e54bec5655f7d8f26e635163bdffaa0",
+  "signature": "Sa1rq1-fjGKnmN4Lnr4CL8FfnDqSCywftY8nY9zVYikh8EnFQ-IUdCYy0y50vGfTI869eXeLYxb5skRyj9bkCw",
   "fileCount": 172,
-  "notes": "1. 全端新增工作流「发布到广场」按钮与发布弹窗（覆盖首页广场、我的库工作流卡片/详情/右键、画布工作流抽屉与分组工具栏），支持选择广场 9 大分类、自动脱敏节点本地素材并署名投稿；2. 飞书云端审核中心全链路打通，审核通过后全员实时同步拉取工作流与风格模板到广场和画布公共模板"
+  "notes": "紧急修复 v4.0.40 更新后本地 API 密钥显示空白及未加载前保存可能覆写密钥的问题：新增启动 0ms 同步回显、未 hydrate 写入防空锁与跨端口/跨更新多级本地密钥备份自动恢复，以后更新绝不清空或改动本地密钥"
 }
