@@ -1,11 +1,11 @@
 {
   "version": "4.0.37",
-  "releasedAt": "2026-12-15T16:55:54.597Z",
+  "releasedAt": "2026-12-16T07:29:00.920Z",
   "patchFileName": "Avelo-Pro-4.0.37.avelo-patch",
   "patchUrl": "./Avelo-Pro-4.0.37.avelo-patch",
-  "sha256": "9ce259bc1da000f601cb6c43730dace1475a7873069df3713f25f68e943f7f23",
-  "archiveSha256": "4afa0bd5c80a37e5c3af6fa38c464eb9b1b1e79877de7cba9c95523f5f0dbd25",
-  "signature": "rUmUGLP11elaEHL9Bq9N1UTziNYsis12BHEiVaAxpavNo7FvwPvhwiSMjqu_axvO93RPIR4q7FK6ECDr1exyDQ",
-  "fileCount": 162,
-  "notes": "v4.0.37：新用户默认使用自填 API Key 的云端模型（不再默认/静默走本机 Codex）；画布右键菜单、新建菜单、多选浮层优化"
+  "sha256": "6ec1e5c54710e2ef6bafbd125bc355037883b75f1f625227a5954265a3992929",
+  "archiveSha256": "94413c8b189183ae2da79de1394024dfdf0141592055900628a6bf89ddaa671a",
+  "signature": "fuB0J-ehdl3Kl-6zTO16xtVrv9FjZrcvlPspgx3YWzG7t4T7_k0Oj8BL_hTcW5hcEaGaPAsGPIIqm-h8J99wCA",
+  "fileCount": 172,
+  "notes": "v4.0.37: 新增 LiZhi AI 网关（全量 113 模型品牌分组+价格标签+精准分档扣费）、更新默认模型偏好、生图/视频统一闪电扣费按钮、3D 产品台纯白底模式（商业棚拍浅长投影+接地影开关+一键拆出白底图+复制当前画面+修复机位预设点击）"
 }
