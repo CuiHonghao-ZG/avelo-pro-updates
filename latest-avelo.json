@@ -1,11 +1,11 @@
 {
-  "version": "4.0.39",
-  "releasedAt": "2026-12-16T08:21:24.411Z",
-  "patchFileName": "Avelo-Pro-4.0.39.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.39.avelo-patch",
-  "sha256": "a7f22c01c277f73b7efb797e0a02e61c3cf7bf5597e435d82599e96175699470",
-  "archiveSha256": "c98356a0512f7bb4da68d740436bebdbbb813735fa8591bc1d2a26afc812a541",
-  "signature": "1m0xsxprukc_jz79KFamqDwFlMTPQGILbdIrXeDoH2lC-Im9ErqfJiO_fdivZ6OgAH2adkx7PHsNrXHFwH-IAg",
+  "version": "4.0.40",
+  "releasedAt": "2026-12-16T15:02:59.455Z",
+  "patchFileName": "Avelo-Pro-4.0.40.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.40.avelo-patch",
+  "sha256": "c67b849e34731905c12a85021f7ae581713b16938a43149eb3c17237368625c3",
+  "archiveSha256": "4b25292df16d17273ec53bf4c58fa1c0183df7b02082f0b9b1ad131f74f29131",
+  "signature": "3WOD_F6YjKz95K6NpzHhlzYf4DXMvaW3knUv_T2-8VqwaEsoS82x-waRC6UYwDa8djWCo6HromKeZkecNC2eCQ",
   "fileCount": 172,
-  "notes": "1. 修复开启两步 0px 防偏移锁且未命中空景缓存时按钮计费未按 2 步显示的问题；2. 3D 拆出冻结图按 H 水平翻转时自动同步翻转方向词（LEFT/RIGHT、Yaw 符号、X 占比）及深度/法线等辅助通道"
+  "notes": "1. 全端新增工作流「发布到广场」按钮与发布弹窗（覆盖首页广场、我的库工作流卡片/详情/右键、画布工作流抽屉与分组工具栏），支持选择广场 9 大分类、自动脱敏节点本地素材并署名投稿；2. 飞书云端审核中心全链路打通，审核通过后全员实时同步拉取工作流与风格模板到广场和画布公共模板"
 }
