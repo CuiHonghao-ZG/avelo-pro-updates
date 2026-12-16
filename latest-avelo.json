@@ -1,11 +1,11 @@
 {
-  "version": "4.0.38",
-  "releasedAt": "2026-12-16T07:33:40.112Z",
-  "patchFileName": "Avelo-Pro-4.0.38.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.38.avelo-patch",
-  "sha256": "7681c5f34709ba576a8e6cae148bbb2cf216923cbe0ff3db8e8afd5fba3964f3",
-  "archiveSha256": "b618a71b52863d4388a034cf00f3480047836c3624015b615d72c3ae63c45ca1",
-  "signature": "UxtAOpST_XIPyjk_R9fMT7wB1YLUajOWj0eRkpHv7TMKGmjhP6zr5Cz9GjGwqF0o86qUiNy01-ZEiFQtgciVCQ",
+  "version": "4.0.39",
+  "releasedAt": "2026-12-16T08:21:24.411Z",
+  "patchFileName": "Avelo-Pro-4.0.39.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.39.avelo-patch",
+  "sha256": "a7f22c01c277f73b7efb797e0a02e61c3cf7bf5597e435d82599e96175699470",
+  "archiveSha256": "c98356a0512f7bb4da68d740436bebdbbb813735fa8591bc1d2a26afc812a541",
+  "signature": "1m0xsxprukc_jz79KFamqDwFlMTPQGILbdIrXeDoH2lC-Im9ErqfJiO_fdivZ6OgAH2adkx7PHsNrXHFwH-IAg",
   "fileCount": 172,
-  "notes": "v4.0.38: 彻底移除 3D 产品台建筑墙角/纯地面/纯白底全部模式下的床脚圆形黑圈阴影"
+  "notes": "1. 修复开启两步 0px 防偏移锁且未命中空景缓存时按钮计费未按 2 步显示的问题；2. 3D 拆出冻结图按 H 水平翻转时自动同步翻转方向词（LEFT/RIGHT、Yaw 符号、X 占比）及深度/法线等辅助通道"
 }
