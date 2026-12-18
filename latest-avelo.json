@@ -1,11 +1,11 @@
 {
-  "version": "4.0.41",
-  "releasedAt": "2026-12-16T15:19:08.324Z",
-  "patchFileName": "Avelo-Pro-4.0.41.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.41.avelo-patch",
-  "sha256": "c9e3a42696e5dfd0a6a503f60020f3a4bfec4b5bc7c5a97d8eb1d82e2346b57a",
-  "archiveSha256": "9d9891785068865e761d808880e178c28e54bec5655f7d8f26e635163bdffaa0",
-  "signature": "Sa1rq1-fjGKnmN4Lnr4CL8FfnDqSCywftY8nY9zVYikh8EnFQ-IUdCYy0y50vGfTI869eXeLYxb5skRyj9bkCw",
-  "fileCount": 172,
-  "notes": "紧急修复 v4.0.40 更新后本地 API 密钥显示空白及未加载前保存可能覆写密钥的问题：新增启动 0ms 同步回显、未 hydrate 写入防空锁与跨端口/跨更新多级本地密钥备份自动恢复，以后更新绝不清空或改动本地密钥"
+  "version": "4.0.42",
+  "releasedAt": "2026-12-18T03:23:51.164Z",
+  "patchFileName": "Avelo-Pro-4.0.42.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.42.avelo-patch",
+  "sha256": "44b0b97e321a774da4b117b9519a3cf793584f0e4cf886031291fe7465507626",
+  "archiveSha256": "f0895908d0de50f096f8f349ab4e25aee563cb691f2846461e62d74f73761569",
+  "signature": "EjNIGl-o-n2sHAI_oOHzR6hlyhGpbfGIIpOpy0kswl0cjjodiSpRZiigJsgWEnddRWQXDP-Pd7JOS-RaShLZCg",
+  "fileCount": 182,
+  "notes": "修复视频节奏入口和九张预览缺失，统一多图卡缩略图和当前主图，支持每张图直接拆分。修复方案构思增量补图重复。"
 }
