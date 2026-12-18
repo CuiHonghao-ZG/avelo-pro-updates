@@ -1,11 +1,11 @@
 {
-  "version": "4.0.42",
-  "releasedAt": "2026-12-18T03:23:51.164Z",
-  "patchFileName": "Avelo-Pro-4.0.42.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.42.avelo-patch",
-  "sha256": "44b0b97e321a774da4b117b9519a3cf793584f0e4cf886031291fe7465507626",
-  "archiveSha256": "f0895908d0de50f096f8f349ab4e25aee563cb691f2846461e62d74f73761569",
-  "signature": "EjNIGl-o-n2sHAI_oOHzR6hlyhGpbfGIIpOpy0kswl0cjjodiSpRZiigJsgWEnddRWQXDP-Pd7JOS-RaShLZCg",
-  "fileCount": 182,
-  "notes": "修复视频节奏入口和九张预览缺失，统一多图卡缩略图和当前主图，支持每张图直接拆分。修复方案构思增量补图重复。"
+  "version": "4.0.43",
+  "releasedAt": "2026-12-18T04:19:01.046Z",
+  "patchFileName": "Avelo-Pro-4.0.43.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.43.avelo-patch",
+  "sha256": "81a5800d18d9501231749b5e8197e653f266530cfa90e71b5a7d354c51f6a3fb",
+  "archiveSha256": "fe0f831d73e59571481e0ac7815b9ec969a4a76ce03d5407de2c0cebd7a54285",
+  "signature": "dmCoL__AUP7H41HLtJruz73vnkS5P6IUPrL5H2qT9Y41cBto1692HACz4vAThxLwGmhnWPNFX4suQM9QueZTCQ",
+  "fileCount": 184,
+  "notes": "乔楚画室生图菜单扩展到 10 个分组，新增豆包限时特价，特价与低价分开显示。启动、切换密钥和手动拉取时同步模型权限和价格，停用或无权限的选项会置灰。修正参考图规格和估价，保留既有网关。"
 }
