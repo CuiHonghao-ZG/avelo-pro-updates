@@ -1,11 +1,11 @@
 {
-  "version": "4.0.45",
-  "releasedAt": "2026-12-21T06:40:18.374Z",
-  "patchFileName": "Avelo-Pro-4.0.45.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.45.avelo-patch",
-  "sha256": "e8a2f4d20fc88a2ea9a38d54073228940767a5a05a66f79b4e7f611a10d9ba2f",
-  "archiveSha256": "e9a9213bc7e702993d1b49741cac15d11f45d877546cbc50ab14ae23f19f6239",
-  "signature": "I6BjuxQtKdGYwbAQurARmBKlnd-22RgXXX2FfacnG2OCBdpaMcTW-i8e0EkGZpEEfftjqIHdKMAF0e543CfNCw",
+  "version": "4.0.46",
+  "releasedAt": "2026-12-21T07:50:08.093Z",
+  "patchFileName": "Avelo-Pro-4.0.46.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.46.avelo-patch",
+  "sha256": "dffe1b57dddfc2d82d7392c1b96b248e5989b953d0bccc9e218703ed66d030e6",
+  "archiveSha256": "f5363e915d89befd685408c80e692fe812ae20140c2696fe389f3885a4c51129",
+  "signature": "rZ87T5PCYa10c1VbSwwk1Omc7ANWHOe53eLGZnahDspurFvxRAV8HsMgt5QX4jabbq6EOiXOHmw3K6colHZKDQ",
   "fileCount": 222,
-  "notes": "1. 广场工作流与风格新增国内 CDN 镜像兜底与重试提示（免梯子全员可见）；2. 修复设置页打开卡顿/崩溃（惰性探测、去全屏毛玻璃、余额查询超时）；3. 内存大幅瘦身（撤销栈50步封顶、原图缓存320项与切项目自动释放）；4. 下线作图反馈与后台无效重试；5. 桌面端新增连续 OOM 熔断安全恢复保护"
+  "notes": "1. 修复视频轮询阶段瞬时网络闪断即报错丢片问题（LiZhi 主备域名自动切换+退避重试）\n2. 新增提交断连自动查单找回与卡面「继续取回」保护，防止重复扣费\n3. 适配 LiZhi Seedance 2.5 Flash 等多模式视频参数（全能参考与首尾帧自动匹配）\n4. 补齐 HappyWan/Vega/HappyHorse/PixVerse/MAGI 2 品牌图标并修复分组与未知模型默认图标"
 }
