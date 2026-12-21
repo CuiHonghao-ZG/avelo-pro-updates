@@ -1,11 +1,11 @@
 {
-  "version": "4.0.43",
-  "releasedAt": "2026-12-18T04:19:01.046Z",
-  "patchFileName": "Avelo-Pro-4.0.43.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.43.avelo-patch",
-  "sha256": "81a5800d18d9501231749b5e8197e653f266530cfa90e71b5a7d354c51f6a3fb",
-  "archiveSha256": "fe0f831d73e59571481e0ac7815b9ec969a4a76ce03d5407de2c0cebd7a54285",
-  "signature": "dmCoL__AUP7H41HLtJruz73vnkS5P6IUPrL5H2qT9Y41cBto1692HACz4vAThxLwGmhnWPNFX4suQM9QueZTCQ",
-  "fileCount": 184,
-  "notes": "乔楚画室生图菜单扩展到 10 个分组，新增豆包限时特价，特价与低价分开显示。启动、切换密钥和手动拉取时同步模型权限和价格，停用或无权限的选项会置灰。修正参考图规格和估价，保留既有网关。"
+  "version": "4.0.44",
+  "releasedAt": "2026-12-21T02:51:18.500Z",
+  "patchFileName": "Avelo-Pro-4.0.44.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.0.44.avelo-patch",
+  "sha256": "c7920af4ead72ef9273c7354be9743795dbdebae0ae2490457cbacf4f1013fae",
+  "archiveSha256": "0a15fff1bfc6a3f6b0bfe784f9061da35600e1731b05532825a027dace7363e7",
+  "signature": "WiAD-6Qqr4NUh1_GpPXZD_SahtyRiOl5B2Paies1zdcpZLkjAbc1bCIRr0q2Tj-IRPDci_WPB6BvaOp6Es0JCw",
+  "fileCount": 1274,
+  "notes": "新增「极净托斯卡纳·有机现代风」麒麟精选风格与6套实拍示范封面；修复风格与工作流发布飞书广场链路并默认免配网关；发布工作流默认自动保留WebP示例图（支持切换纯骨架模式）；修复风格广场重复卡片与选风格后的极简提示词引导；同步NB3工作台深色毛玻璃菜单与7大功能引导。"
 }
