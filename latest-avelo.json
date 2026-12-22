@@ -1,11 +1,11 @@
 {
-  "version": "4.0.47",
-  "releasedAt": "2026-12-21T08:08:11.969Z",
-  "patchFileName": "Avelo-Pro-4.0.47.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.0.47.avelo-patch",
-  "sha256": "55c3c7ae804f35d5c3c75021901e0a895d29cb5baac011fa1db1ee21e3fd515e",
-  "archiveSha256": "1d5e38d1e7883622fec1f7f79485d152d3eb97afcdf79bc2450086983602e186",
-  "signature": "UNwDzdA1irbH3lHrQdz2rN4OxB25tXwYeIun_DwFfN6QkiHBW0w06wbeF8CudED0jInmxXBspG3q5oguaNzfDQ",
-  "fileCount": 222,
-  "notes": "拖入、粘贴或上传图片改为无损保留原始分辨率与格式（完整保留 4K/8K 原图及 PNG 透明通道），不再因体积大于 4MB 被强制压缩至 2048px JPEG；同时保留 512px 缩略图确保画布流畅缩放。"
+  "version": "4.1.0",
+  "releasedAt": "2026-12-22T16:57:39.090Z",
+  "patchFileName": "Avelo-Pro-4.1.0.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.0.avelo-patch",
+  "sha256": "c96b9702c6394b42de07b0e26680f886e71b68c599d34527263cd92202ba0632",
+  "archiveSha256": "c439b7282dede7ec077411d69d30c67779b96f36d934712c3c0b428dc47ab13a",
+  "signature": "AGktEJpE-BPsw-l8LkrIUiI_cFMbHt2womYMQkcsQ65GIBIEuR38nFkteWQic4rwmvlWGMlJEPSWW2TNXhaeCw",
+  "fileCount": 263,
+  "notes": "Avelo PRO v4.1.0 重大版本更新：1. 全面对齐桌面端极简外壳（46px顶栏、左侧208px导航、首页背景视频换新、创作精选/技能/风格统一、清爽设置面板与日志反馈弹窗）；2. 画布默认开启移动工具(V)，修复素材广场/资产库/节点列表及右侧抽屉溢出遮挡、统一「脚本」名称与图标、修复顶栏菜单与余额显示；3. 升级串联工作流智能整理排版与多图历史版本管理、音频/剪辑器/脚本工作台体验；4. 消除 6 个关闭态弹窗隐性重渲染与列表毛玻璃卡顿，大幅提升 120Hz 画布与列表流畅度。"
 }
