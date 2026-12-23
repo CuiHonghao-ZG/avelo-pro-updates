@@ -1,11 +1,11 @@
 {
-  "version": "4.1.0",
-  "releasedAt": "2026-12-22T16:57:39.090Z",
-  "patchFileName": "Avelo-Pro-4.1.0.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.0.avelo-patch",
-  "sha256": "c96b9702c6394b42de07b0e26680f886e71b68c599d34527263cd92202ba0632",
-  "archiveSha256": "c439b7282dede7ec077411d69d30c67779b96f36d934712c3c0b428dc47ab13a",
-  "signature": "AGktEJpE-BPsw-l8LkrIUiI_cFMbHt2womYMQkcsQ65GIBIEuR38nFkteWQic4rwmvlWGMlJEPSWW2TNXhaeCw",
-  "fileCount": 263,
-  "notes": "Avelo PRO v4.1.0 重大版本更新：1. 全面对齐桌面端极简外壳（46px顶栏、左侧208px导航、首页背景视频换新、创作精选/技能/风格统一、清爽设置面板与日志反馈弹窗）；2. 画布默认开启移动工具(V)，修复素材广场/资产库/节点列表及右侧抽屉溢出遮挡、统一「脚本」名称与图标、修复顶栏菜单与余额显示；3. 升级串联工作流智能整理排版与多图历史版本管理、音频/剪辑器/脚本工作台体验；4. 消除 6 个关闭态弹窗隐性重渲染与列表毛玻璃卡顿，大幅提升 120Hz 画布与列表流畅度。"
+  "version": "4.1.1",
+  "releasedAt": "2026-12-23T03:18:48.636Z",
+  "patchFileName": "Avelo-Pro-4.1.1.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.1.avelo-patch",
+  "sha256": "c5f598dc77a48aa4455463973a0a53c2cc09c31882f463ecda136705817e8366",
+  "archiveSha256": "06ee3ce181b34287327b4da20d47475f8e91fdfd9bf301ea1fbc52aaa99bec14",
+  "signature": "bQ9krLBOQ-CVW-rlyZAvtQb3IyKLSSNeBHN6r_Ce9VFaymoZhbD1TsRVa-cF18QoQcWPi2d9q-gGqMkqPe7HDg",
+  "fileCount": 235,
+  "notes": "1. 全局视觉统一：彻底移除蓝紫色调与厚重阴影，对齐纯炭灰质感、统一平行圆角与流光连线\n2. 首页与资产重组：新增独立「历史生成」页，重排精选与资产分类顺序，精修顶部 Avelo PRO 标题栏\n3. 画布与组件精修：可停靠左侧抽屉、重构生图/视频浮窗与工具栏、升级纯色技能封面与对齐细节\n4. 120fps 性能优化：修复百节点画布滚动缩放卡顿与历史面板加载流畅度"
 }
