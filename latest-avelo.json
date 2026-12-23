@@ -1,11 +1,11 @@
 {
-  "version": "4.1.1",
-  "releasedAt": "2026-12-23T03:18:48.636Z",
-  "patchFileName": "Avelo-Pro-4.1.1.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.1.avelo-patch",
-  "sha256": "c5f598dc77a48aa4455463973a0a53c2cc09c31882f463ecda136705817e8366",
-  "archiveSha256": "06ee3ce181b34287327b4da20d47475f8e91fdfd9bf301ea1fbc52aaa99bec14",
-  "signature": "bQ9krLBOQ-CVW-rlyZAvtQb3IyKLSSNeBHN6r_Ce9VFaymoZhbD1TsRVa-cF18QoQcWPi2d9q-gGqMkqPe7HDg",
-  "fileCount": 235,
-  "notes": "1. 全局视觉统一：彻底移除蓝紫色调与厚重阴影，对齐纯炭灰质感、统一平行圆角与流光连线\n2. 首页与资产重组：新增独立「历史生成」页，重排精选与资产分类顺序，精修顶部 Avelo PRO 标题栏\n3. 画布与组件精修：可停靠左侧抽屉、重构生图/视频浮窗与工具栏、升级纯色技能封面与对齐细节\n4. 120fps 性能优化：修复百节点画布滚动缩放卡顿与历史面板加载流畅度"
+  "version": "4.1.2",
+  "releasedAt": "2026-12-23T05:38:58.073Z",
+  "patchFileName": "Avelo-Pro-4.1.2.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.2.avelo-patch",
+  "sha256": "15600daa91281b0ef5839cab059ebd4163ed16d3a5c60920adc9bbe8ee8b12ae",
+  "archiveSha256": "7387026aa7e01f171c152bb81ea9cd293ca6ca9ba8c226ca2fe66215f65a23f9",
+  "signature": "mbTDz9wDWlkyL9510ih-M5w_t0V6osuI7sMNrdUtDsQ7c1gwpx9U04ERloST29AuD2DSgnK6XjVg02hAn4K2CA",
+  "fileCount": 260,
+  "notes": "1. 3D 产品台升级：镜头/产品/床垫分页重排与去重，新增左墙距/右墙距双墙独立调节，120fps 零分配素棚渲染，统一卡片圆角与亮青构图线\n2. 3D 卡片交互优化：小卡片禁用滚轮缩放避免与画布缩放冲突，移除拆分视角时的顶部提示胶囊，对齐全屏与拆出卡片边距\n3. 3D 导演台重构：修复人物与物体消失及机位画中画黑屏，初始居中单人物默认场景，顶部精简相机垂直按钮与列表缩略图\n4. 顶部「发布与分享」修复：下拉菜单对齐为发布当前画布到广场、发布已有工作流与分享项目工程包"
 }
