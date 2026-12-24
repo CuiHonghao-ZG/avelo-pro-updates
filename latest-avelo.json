@@ -1,11 +1,11 @@
 {
-  "version": "4.1.3",
-  "releasedAt": "2026-12-23T11:44:55.819Z",
-  "patchFileName": "Avelo-Pro-4.1.3.avelo-patch",
-  "patchUrl": "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/v4.1.3/Avelo-Pro-4.1.3.avelo-patch",
-  "sha256": "a349eccef6481169eda9f6f93c68726cb37992117b9a9eb6979c3dbf0c7f8651",
-  "archiveSha256": "ab527a21ec3a79503fff06497553a4c244767aa3f26b27c1202a72b8d7b1e9b0",
-  "signature": "Yjdwmu8lDDNdrlz09kZ-DuuArNRm5zbjT173oEHpHI8_kh5xpLi8ffiHEzpz-bvIJ57oyNLaTtF-6fLMwyIpBw",
-  "fileCount": 261,
-  "notes": "1. 修复 3D 产品模型库混入无 GLB 产品资料卡及画布小面板点击模型无法切换；2. 乔楚画室视频列表移除无权限 SD 模型仅保留官方 H3；3. 修复生图完成从上往下带黑边逐行加载，改为完整解码后单帧无黑边显现；4. 全面对齐重绘/扩图/放大/打光/裁剪/视频小功能圆角与零重阴影；5. LiZhi 费率校准、无框大图标、更新防报错与 33MB 体积瘦身"
+  "version": "4.1.4",
+  "releasedAt": "2026-12-24T07:01:30.430Z",
+  "patchFileName": "Avelo-Pro-4.1.4.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.4.avelo-patch",
+  "sha256": "64f4e51fbb779be231de5c1215e361e136eedbcb7b35241fad048651d9bd6f66",
+  "archiveSha256": "5c551844d01905e8c7601962a1c48b4973b8f6cd2dbdfc430f006e6c3e5cd65b",
+  "signature": "y1aCIK1bs3zMNzTBcQuR8fsB8wb1WXTZzaRVE238A7O6khCwrcd5vkfgEvXYFSC1E5PqkS4d3EmVVQgl15eACg",
+  "fileCount": 220,
+  "notes": "1. 集成画布提速版（e24f697）：Canvas 分包瘦身 50%、拖拽重渲染隔离、CSS 点阵背景与高性能 GPU 加速；2. 全部 8 款电动床支持模块化可拆床腿、多档高度调节（含零间隙拆腿、MLT500 脚轮独立开关）与分节拆解拉缝，旧模型无需重下即生效；3. 升级外露实心螺旋螺纹（无六角螺母并沉入凹槽底面）、床腿底部母孔与拉丝铝外筒/纯银内推杆材质；4. 修复 JCT600 内部五金误显银色（统一哑光黑）与厚板底面浮空问题；5. 修复 MLT100（T100）床架布围边未细分及电机推杆未连接横插销"
 }
