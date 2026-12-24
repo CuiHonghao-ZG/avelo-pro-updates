@@ -1,0 +1,160 @@
+{
+  "schema": "avelo-pack-catalog/v1",
+  "updatedAt": "2026-12-24T07:12:10.503Z",
+  "version": "1.1.0",
+  "encrypted": true,
+  "packs": [
+    {
+      "id": "pack-sku-builtin-sku-jct600",
+      "skuId": "builtin-sku-jct600",
+      "skuCode": "JCT600",
+      "name": "JCT600 厚板 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "亚马逊主力款 · 9.8cm加厚中灰暖炭色亚麻混纺软包床板（清晰可见织物编织肌理，非死黑） · 四档床垫一键切换 · 6条腿（4节等长3英寸塑料床腿，总高12英寸，可0/3/6/9/12英寸调节，螺纹接口可拆卸） · Queen/TXL/SK 无级双滑块与人物贴合联动",
+      "fileName": "Avelo-Bed-JCT600.avelokit",
+      "sizeBytes": 53398662,
+      "sha256": "7fb1168fd744243c807d9f76311ead0b287b5653c34a884b5efbcb293ce18cd8",
+      "poseCount": 2,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCT600.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCT600.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-jct600-slim",
+      "skuId": "builtin-sku-jct600-slim",
+      "skuCode": "JCT600-DTC",
+      "name": "JCT600 薄板 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "独立站专属 · 7.0cm现代纤薄中灰暖炭色亚麻混纺软包床板（清晰可见织物编织肌理，非死黑） · 6条腿（4节等长3英寸塑料床腿，总高12英寸，可0/3/6/9/12英寸调节，螺纹接口可拆卸） · 四档床垫一键切换 · Queen/TXL/SK 无级双滑块与人物贴合联动",
+      "fileName": "Avelo-Bed-JCT600-DTC.avelokit",
+      "sizeBytes": 58534935,
+      "sha256": "f893d1cf953810c26ead60042f234b11ee9ddc6dfa4620eaced7d4aedb5da032",
+      "poseCount": 2,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCT600-DTC.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCT600-DTC.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-mlt600",
+      "skuId": "builtin-sku-mlt600",
+      "skuCode": "MLT600",
+      "name": "MLT600 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "迈联主力软包电动床 · 外黑内白双拼防滑面板 · 侧边收纳储物袋 · 6条腿（4英寸短节+8英寸长节不对称金属腿，总高12英寸，可0/4/8/12英寸调节，螺纹接口可拆卸） · 脚端金属防滑挡杆 · Queen/TXL/SK 无级双滑块与人物贴合联动",
+      "fileName": "Avelo-Bed-MLT600.avelokit",
+      "sizeBytes": 54687559,
+      "sha256": "f86bbb47589bfab7af04a2498d2cc64cbf13dc92b40bb86bde1da805d504f9c3",
+      "poseCount": 2,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT600.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT600.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-mlt450",
+      "skuId": "builtin-sku-mlt450",
+      "skuCode": "MLT450",
+      "name": "MLT450 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "现代深灰极简电动床 · 外灰内黑一体包覆床板（无侧袋利落边框） · 6条腿（4英寸短节+8英寸长节不对称金属腿，总高12英寸，可0/4/8/12英寸调节，螺纹接口可拆卸） · 脚端挡杆 · Queen/TXL/SK 无级双滑块与人物贴合联动",
+      "fileName": "Avelo-Bed-MLT450.avelokit",
+      "sizeBytes": 60329788,
+      "sha256": "2d3bdda676dc972c65d3c142e1da1158aebdf9a332b221dc7f92aa129927bfd5",
+      "poseCount": 2,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT450.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT450.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-mlt500",
+      "skuId": "builtin-sku-mlt500",
+      "skuCode": "MLT500",
+      "name": "MLT500 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "居家康养护栏轮子款电动床 · Twin XL 单人规格 · 双侧安全助力扶手护栏 + 6组带刹车万向脚轮（每组2节支腿，脚轮开关可按0/1/2节独立组合，螺纹接口可拆卸） · 背腿无级升降与人物贴合联动",
+      "fileName": "Avelo-Bed-MLT500.avelokit",
+      "sizeBytes": 120730351,
+      "sha256": "5eb9b85e1c917aadc8740d8a2a8feeb8938a62a9fd3f0d3a107f9b74566f39b2",
+      "poseCount": 1,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT500.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT500.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-mlt100",
+      "skuId": "builtin-sku-mlt100",
+      "skuCode": "MLT100",
+      "name": "MLT100 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "经典圆角轻量电动床 · 柔和防撞大圆角炭黑软包边框 · 6条腿（4英寸短节+8英寸长节不对称金属腿，总高12英寸，可0/4/8/12英寸调节，螺纹接口可拆卸） · 高性价比快装钢架结构与脚端挡杆 · Queen/TXL/SK 无级双滑块与人物贴合联动",
+      "fileName": "Avelo-Bed-MLT100.avelokit",
+      "sizeBytes": 69174978,
+      "sha256": "110ce7895f8cf8f657ecbf90e5c6019634057dc80c4856da5fcfcbfba1f3c5a1",
+      "poseCount": 2,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT100.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-MLT100.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-jce300",
+      "skuId": "builtin-sku-jce300",
+      "skuCode": "JCE300",
+      "name": "JCE300 厚板 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "捷昌旗舰排骨条电动床（3.3cm加厚边框版） · 4条腿（3节等长3英寸塑料床腿，总高9英寸，可0/3/6/9英寸调节，螺纹接口可拆卸） · King 大尺寸双人/家庭规格 · 高弹透气排骨条承托系统 · 无级升降与夫妻/亲子贴合联动",
+      "fileName": "Avelo-Bed-JCE300.avelokit",
+      "sizeBytes": 31867991,
+      "sha256": "d67d7a38163511f2d1cd7e899dd7292d1857bd5935bf092da6cdb16296c194d5",
+      "poseCount": 1,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCE300.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCE300.avelokit"
+      ]
+    },
+    {
+      "id": "pack-sku-builtin-sku-jce300-slim",
+      "skuId": "builtin-sku-jce300-slim",
+      "skuCode": "JCE300-SLIM",
+      "name": "JCE300 薄板 产品模型包",
+      "category": "电动床",
+      "version": "1.1.0",
+      "description": "捷昌现代纤薄排骨条电动床（2.5cm纤薄边框版） · 4条腿（3节等长3英寸塑料床腿，总高9英寸，可0/3/6/9英寸调节，螺纹接口可拆卸） · King 大尺寸双人/家庭规格 · 悬浮感极简排骨条承托系统 · 无级升降与夫妻/亲子贴合联动",
+      "fileName": "Avelo-Bed-JCE300-SLIM.avelokit",
+      "sizeBytes": 31884140,
+      "sha256": "bf7aa8d5d6d2addd18dd27631237182657752f714829b4f5bbe8ba85baa82f7a",
+      "poseCount": 1,
+      "packFormat": "avkb",
+      "encrypted": true,
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCE300-SLIM.avelokit",
+        "https://github.com/CuiHonghao-ZG/avelo-pro-updates/releases/download/packs-v1.1.0/Avelo-Bed-JCE300-SLIM.avelokit"
+      ]
+    }
+  ]
+}
