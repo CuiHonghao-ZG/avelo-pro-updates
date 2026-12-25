@@ -1,11 +1,11 @@
 {
-  "version": "4.1.4",
-  "releasedAt": "2026-12-24T07:01:30.430Z",
-  "patchFileName": "Avelo-Pro-4.1.4.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.4.avelo-patch",
-  "sha256": "64f4e51fbb779be231de5c1215e361e136eedbcb7b35241fad048651d9bd6f66",
-  "archiveSha256": "5c551844d01905e8c7601962a1c48b4973b8f6cd2dbdfc430f006e6c3e5cd65b",
-  "signature": "y1aCIK1bs3zMNzTBcQuR8fsB8wb1WXTZzaRVE238A7O6khCwrcd5vkfgEvXYFSC1E5PqkS4d3EmVVQgl15eACg",
+  "version": "4.1.5",
+  "releasedAt": "2026-12-25T01:40:19.537Z",
+  "patchFileName": "Avelo-Pro-4.1.5.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.5.avelo-patch",
+  "sha256": "dbb2ded860d17c7e8207909186b9cf03bca8d455006b87c47fbd002c9f366e21",
+  "archiveSha256": "889ece5c468b86be9865f110214545c64932c4595ef384674ff94162c173e190",
+  "signature": "qPGnTw-6VYCLb_5msvGNuuoGDnNwyUh8gUwT3Ru86wpGBq_cj0QNc2TGYfJsUK23M0MkVvb_LGHeUTKeSxm5AA",
   "fileCount": 220,
-  "notes": "1. 集成画布提速版（e24f697）：Canvas 分包瘦身 50%、拖拽重渲染隔离、CSS 点阵背景与高性能 GPU 加速；2. 全部 8 款电动床支持模块化可拆床腿、多档高度调节（含零间隙拆腿、MLT500 脚轮独立开关）与分节拆解拉缝，旧模型无需重下即生效；3. 升级外露实心螺旋螺纹（无六角螺母并沉入凹槽底面）、床腿底部母孔与拉丝铝外筒/纯银内推杆材质；4. 修复 JCT600 内部五金误显银色（统一哑光黑）与厚板底面浮空问题；5. 修复 MLT100（T100）床架布围边未细分及电机推杆未连接横插销"
+  "notes": "v4.1.5 画布交互与节点体验精修：\n1. 框选后左右「+」批量拖线修复为白色流动虚线，与单节点连线一致；\n2. 框选悬浮栏「布局」下拉菜单将「按连线流程整理」置顶到第 1 项；\n3. 移除空白图像/视频生成卡顶部重复的「上传」按钮；\n4. 修复报错卡片四角双层圆角露出的小黑边；\n5. 生成中打开「节点历史」不再把旧图误标为「当前」，且支持点击任意历史图掀开遮罩预览并一键返回生成进度；\n6. 修复 Alt/Ctrl 拖拽复制逻辑：原节点、连线与生成任务留在原地不动，拖拽移动表层新副本并清理副本运行态；\n7. 修复报错覆层关闭按钮被右上角按钮遮挡的问题，为防重发提示新增「关闭提示」按钮。"
 }
