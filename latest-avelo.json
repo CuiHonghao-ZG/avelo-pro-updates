@@ -1,11 +1,11 @@
 {
-  "version": "4.1.5",
-  "releasedAt": "2026-12-25T01:40:19.537Z",
-  "patchFileName": "Avelo-Pro-4.1.5.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.5.avelo-patch",
-  "sha256": "dbb2ded860d17c7e8207909186b9cf03bca8d455006b87c47fbd002c9f366e21",
-  "archiveSha256": "889ece5c468b86be9865f110214545c64932c4595ef384674ff94162c173e190",
-  "signature": "qPGnTw-6VYCLb_5msvGNuuoGDnNwyUh8gUwT3Ru86wpGBq_cj0QNc2TGYfJsUK23M0MkVvb_LGHeUTKeSxm5AA",
-  "fileCount": 220,
-  "notes": "v4.1.5 画布交互与节点体验精修：\n1. 框选后左右「+」批量拖线修复为白色流动虚线，与单节点连线一致；\n2. 框选悬浮栏「布局」下拉菜单将「按连线流程整理」置顶到第 1 项；\n3. 移除空白图像/视频生成卡顶部重复的「上传」按钮；\n4. 修复报错卡片四角双层圆角露出的小黑边；\n5. 生成中打开「节点历史」不再把旧图误标为「当前」，且支持点击任意历史图掀开遮罩预览并一键返回生成进度；\n6. 修复 Alt/Ctrl 拖拽复制逻辑：原节点、连线与生成任务留在原地不动，拖拽移动表层新副本并清理副本运行态；\n7. 修复报错覆层关闭按钮被右上角按钮遮挡的问题，为防重发提示新增「关闭提示」按钮。"
+  "version": "4.1.6",
+  "releasedAt": "2026-12-25T03:42:10.286Z",
+  "patchFileName": "Avelo-Pro-4.1.6.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.6.avelo-patch",
+  "sha256": "6f67356d6f77c99009d7c2dfeb94e52172ade3a98de61dd643f5e19ff8e8bdb4",
+  "archiveSha256": "95dcb6089bd5b23a686ef24681ec0fb008542261fcfaeac4ca3c19779ee1a173",
+  "signature": "FKpREMjT7Mfb51LdDIfvG9GgVmkmb1SsMml7u5Ta11BKlZwtLFgUUTe3FA-61OYrZA9gsOtc2sN3zPIZqNbrAg",
+  "fileCount": 221,
+  "notes": "v4.1.6 丝滑交互动效、分组遍历生成与全链路流畅度升级：\n1. 统一画布顺手手势：默认左键平移画布、空白左键双击弹出节点菜单（附白色清脆点击涟漪动效）、右键长按拖拽同时框选节点与连线（移除底部持久白条与左下角 V/H 切换键）；\n2. 打组与框选边界 1:1 严格对齐，新增「分组原生遍历生成」与扇形堆叠引用槽位；拖入本地文件夹自动打组排布，移除冗余收纳与文件夹概念；\n3. 全屏大图预览弹窗放大主图占比并精简布局，移除冗余「收藏」按钮；工作流卡片「已发布」徽标统一改为纯白文字；\n4. 全软件实装轻盈无重影丝滑动效体系：磁吸滑块、胶囊切换、弹窗/抽屉平滑展开与按压微反馈；\n5. 底层渲染与交互流畅度深度提速：点阵背景改纯 GPU 平移、右键框选贝塞尔连线改 O(1) 纯数值计算与增量派发、高回报率鼠标连接点磁吸与悬浮栏零重排、清理冗余全屏毛玻璃并启用大图网格离屏虚拟化。"
 }
