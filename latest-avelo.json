@@ -1,11 +1,11 @@
 {
-  "version": "4.1.6",
-  "releasedAt": "2026-12-25T03:42:10.286Z",
-  "patchFileName": "Avelo-Pro-4.1.6.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.6.avelo-patch",
-  "sha256": "6f67356d6f77c99009d7c2dfeb94e52172ade3a98de61dd643f5e19ff8e8bdb4",
-  "archiveSha256": "95dcb6089bd5b23a686ef24681ec0fb008542261fcfaeac4ca3c19779ee1a173",
-  "signature": "FKpREMjT7Mfb51LdDIfvG9GgVmkmb1SsMml7u5Ta11BKlZwtLFgUUTe3FA-61OYrZA9gsOtc2sN3zPIZqNbrAg",
-  "fileCount": 221,
-  "notes": "v4.1.6 丝滑交互动效、分组遍历生成与全链路流畅度升级：\n1. 统一画布顺手手势：默认左键平移画布、空白左键双击弹出节点菜单（附白色清脆点击涟漪动效）、右键长按拖拽同时框选节点与连线（移除底部持久白条与左下角 V/H 切换键）；\n2. 打组与框选边界 1:1 严格对齐，新增「分组原生遍历生成」与扇形堆叠引用槽位；拖入本地文件夹自动打组排布，移除冗余收纳与文件夹概念；\n3. 全屏大图预览弹窗放大主图占比并精简布局，移除冗余「收藏」按钮；工作流卡片「已发布」徽标统一改为纯白文字；\n4. 全软件实装轻盈无重影丝滑动效体系：磁吸滑块、胶囊切换、弹窗/抽屉平滑展开与按压微反馈；\n5. 底层渲染与交互流畅度深度提速：点阵背景改纯 GPU 平移、右键框选贝塞尔连线改 O(1) 纯数值计算与增量派发、高回报率鼠标连接点磁吸与悬浮栏零重排、清理冗余全屏毛玻璃并启用大图网格离屏虚拟化。"
+  "version": "4.1.7",
+  "releasedAt": "2026-12-25T08:09:53.521Z",
+  "patchFileName": "Avelo-Pro-4.1.7.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.7.avelo-patch",
+  "sha256": "88af9fc0c181b80c3475b41a1db7a871d394f91f9c048d1dba57d8feabe10d51",
+  "archiveSha256": "eeae1b390be9fd58f720ddde8b7ba94cd755f47e8942a4f21773cadcca4be069",
+  "signature": "IVIwVIFXaB2T5aSos-_UhYolWNBH27ZjVi_JFoj6XKHvkZNltIKG4TWz0VKr5wZM2u-aWK0_EhMu6-07c-34BA",
+  "fileCount": 222,
+  "notes": "v4.1.7 节点历史精修、Ctrl+D 连线继承、参数弹窗防遮挡与顶栏效率升级：\n1. 节点历史移除顶部遮挡悬浮条，改为列表行内「设为当前」按钮并放宽时间戳显示，生成中预览提供紧凑「看进度」按钮，关闭面板自动退出预览；\n2. 全部悬浮下拉弹窗升级为 Body 锚点实时追踪，切换画面比例（如 16:9→21:9）不再遮挡底部栏；分辨率（1K/2K/4K/8K）与数量（1张/2张/4张/8张）自适应单行 4 列排版；\n3. Ctrl+D 复制节点自动继承上游连线资产与 @图片1/@图片2 引用位次，支持连续分叉测试多套风格且可一步 Ctrl+Z 完整撤回；\n4. 顶部项目标签支持双击原地重命名并同步落库；画布右上角精简为「导出」（直接另存工程包自选位置）与「发布」（仅保留广场与工作流发布）；\n5. LiZhi 模型列表同步自动清理已下架旧缓存（移除已下架的 MAGI 2 按次并平滑迁至 MAGI 2，启动静默刷新），同步升级视频模型中文分组与分镜剧本表/多角度面板。"
 }
