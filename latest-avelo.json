@@ -1,11 +1,11 @@
 {
-  "version": "4.1.7",
-  "releasedAt": "2026-12-25T08:09:53.521Z",
-  "patchFileName": "Avelo-Pro-4.1.7.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.7.avelo-patch",
-  "sha256": "88af9fc0c181b80c3475b41a1db7a871d394f91f9c048d1dba57d8feabe10d51",
-  "archiveSha256": "eeae1b390be9fd58f720ddde8b7ba94cd755f47e8942a4f21773cadcca4be069",
-  "signature": "IVIwVIFXaB2T5aSos-_UhYolWNBH27ZjVi_JFoj6XKHvkZNltIKG4TWz0VKr5wZM2u-aWK0_EhMu6-07c-34BA",
-  "fileCount": 222,
-  "notes": "v4.1.7 节点历史精修、Ctrl+D 连线继承、参数弹窗防遮挡与顶栏效率升级：\n1. 节点历史移除顶部遮挡悬浮条，改为列表行内「设为当前」按钮并放宽时间戳显示，生成中预览提供紧凑「看进度」按钮，关闭面板自动退出预览；\n2. 全部悬浮下拉弹窗升级为 Body 锚点实时追踪，切换画面比例（如 16:9→21:9）不再遮挡底部栏；分辨率（1K/2K/4K/8K）与数量（1张/2张/4张/8张）自适应单行 4 列排版；\n3. Ctrl+D 复制节点自动继承上游连线资产与 @图片1/@图片2 引用位次，支持连续分叉测试多套风格且可一步 Ctrl+Z 完整撤回；\n4. 顶部项目标签支持双击原地重命名并同步落库；画布右上角精简为「导出」（直接另存工程包自选位置）与「发布」（仅保留广场与工作流发布）；\n5. LiZhi 模型列表同步自动清理已下架旧缓存（移除已下架的 MAGI 2 按次并平滑迁至 MAGI 2，启动静默刷新），同步升级视频模型中文分组与分镜剧本表/多角度面板。"
+  "version": "4.1.8",
+  "releasedAt": "2026-12-25T10:05:53.621Z",
+  "patchFileName": "Avelo-Pro-4.1.8.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.8.avelo-patch",
+  "sha256": "74d5f247acc827fb070f4858374deac9dea6d935afdfc74de9117674fabf2e21",
+  "archiveSha256": "792f7382c24d8096c2c0d28ab639ae23a5efa7e6dd3f0f8c708ca6d40aceab45",
+  "signature": "arCEsbkG2No4voyZMbijNWU3RasISFjXyy64MTcwALqdIzDOCmF1ieWFm4ZMklJ_qjuoJqePQdt3ouswm75aBQ",
+  "fileCount": 224,
+  "notes": "1. 双 3D 台新增床垫模型「55 · 白波灰麻」（共 13 款）：纯白立体流波提花上围、无滚边平齐中缝与细密哑光中性花灰下围，全量兼容现有动态电动床；2. 画布左侧抽屉加宽至 376px，素材广场接入双向同步「角色库」；3. 节点历史、参数弹窗防遮挡与视频模型分类体验优化。"
 }
