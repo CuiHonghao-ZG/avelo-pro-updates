@@ -1,11 +1,11 @@
 {
-  "version": "4.1.9",
-  "releasedAt": "2026-12-29T02:33:39.350Z",
-  "patchFileName": "Avelo-Pro-4.1.9.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.9.avelo-patch",
-  "sha256": "ee09baacdfab8567bb9d5cc7c0b16f9a81bc98429d45dae086f19d57eb7dd7cd",
-  "archiveSha256": "ec5df2e3da0e74a41a887b51da964941078920fd919417964658514661ef3d65",
-  "signature": "yP_G4uN2Y2X2aKnWH5DjigZvMu4J4Hj3tceCCu4luodHY0DaRWFVWW1VEZ_-2ea1x1qekFoWxdS9aCcO1QzNCg",
-  "fileCount": 224,
-  "notes": "1. LiZhi omni-flash-1.2 默认时长调整为 8s（命中 ¥0.06/秒 高稳线，避免误走 ¥2.19/次按次线）\n2. 新增 1080p 非 4/6/8/10s 与超 3 张参考图提交前拦截、真实报价及一键修正提示\n3. 顶栏 LiZhi 余额同步计入单密钥剩余额度，限额耗尽时直观显示 ¥0.00"
+  "version": "4.1.10",
+  "releasedAt": "2026-12-29T09:25:38.369Z",
+  "patchFileName": "Avelo-Pro-4.1.10.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.10.avelo-patch",
+  "sha256": "9372483f653dd9f8a9ffc8bc2584d08d70c02247390b54595212bc2f1574efd7",
+  "archiveSha256": "2aad472129dde9ef8e61658451af9a8593b14ac7e7e0ca3b47dbf509f6bd763d",
+  "signature": "Gk-ENRkIh4tJ2q6Ty-YQtqYxQINnwwQXp-O5wJbMyVOSJqwLhkw7z62nOSmb-m5lkqS4lwzaE5p-sIBoLaImCg",
+  "fileCount": 225,
+  "notes": "1. 全员免配腾讯云上海 COS 临时视频中转：本地 MP4 拖进画布直接支持 LiZhi / 乔楚视频参考及豆包音频 1.5 视频配声·分轨·翻配（1天自动清除，设置页支持一键测试与自定义桶）\n2. 修复云端视频卡片连线给 LiZhi 二次参考时被误判为本地 Blob 的问题"
 }
