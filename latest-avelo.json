@@ -1,11 +1,11 @@
 {
-  "version": "4.1.8",
-  "releasedAt": "2026-12-25T10:05:53.621Z",
-  "patchFileName": "Avelo-Pro-4.1.8.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.8.avelo-patch",
-  "sha256": "74d5f247acc827fb070f4858374deac9dea6d935afdfc74de9117674fabf2e21",
-  "archiveSha256": "792f7382c24d8096c2c0d28ab639ae23a5efa7e6dd3f0f8c708ca6d40aceab45",
-  "signature": "arCEsbkG2No4voyZMbijNWU3RasISFjXyy64MTcwALqdIzDOCmF1ieWFm4ZMklJ_qjuoJqePQdt3ouswm75aBQ",
+  "version": "4.1.9",
+  "releasedAt": "2026-12-29T02:33:39.350Z",
+  "patchFileName": "Avelo-Pro-4.1.9.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.9.avelo-patch",
+  "sha256": "ee09baacdfab8567bb9d5cc7c0b16f9a81bc98429d45dae086f19d57eb7dd7cd",
+  "archiveSha256": "ec5df2e3da0e74a41a887b51da964941078920fd919417964658514661ef3d65",
+  "signature": "yP_G4uN2Y2X2aKnWH5DjigZvMu4J4Hj3tceCCu4luodHY0DaRWFVWW1VEZ_-2ea1x1qekFoWxdS9aCcO1QzNCg",
   "fileCount": 224,
-  "notes": "1. 双 3D 台新增床垫模型「55 · 白波灰麻」（共 13 款）：纯白立体流波提花上围、无滚边平齐中缝与细密哑光中性花灰下围，全量兼容现有动态电动床；2. 画布左侧抽屉加宽至 376px，素材广场接入双向同步「角色库」；3. 节点历史、参数弹窗防遮挡与视频模型分类体验优化。"
+  "notes": "1. LiZhi omni-flash-1.2 默认时长调整为 8s（命中 ¥0.06/秒 高稳线，避免误走 ¥2.19/次按次线）\n2. 新增 1080p 非 4/6/8/10s 与超 3 张参考图提交前拦截、真实报价及一键修正提示\n3. 顶栏 LiZhi 余额同步计入单密钥剩余额度，限额耗尽时直观显示 ¥0.00"
 }
