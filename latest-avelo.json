@@ -1,11 +1,11 @@
 {
-  "version": "4.1.10",
-  "releasedAt": "2026-12-29T09:25:38.369Z",
-  "patchFileName": "Avelo-Pro-4.1.10.avelo-patch",
-  "patchUrl": "./Avelo-Pro-4.1.10.avelo-patch",
-  "sha256": "9372483f653dd9f8a9ffc8bc2584d08d70c02247390b54595212bc2f1574efd7",
-  "archiveSha256": "2aad472129dde9ef8e61658451af9a8593b14ac7e7e0ca3b47dbf509f6bd763d",
-  "signature": "Gk-ENRkIh4tJ2q6Ty-YQtqYxQINnwwQXp-O5wJbMyVOSJqwLhkw7z62nOSmb-m5lkqS4lwzaE5p-sIBoLaImCg",
+  "version": "4.1.11",
+  "releasedAt": "2026-12-30T06:26:20.381Z",
+  "patchFileName": "Avelo-Pro-4.1.11.avelo-patch",
+  "patchUrl": "./Avelo-Pro-4.1.11.avelo-patch",
+  "sha256": "fec9dac83795e1723d868372315ec8b12ee0f0e7f7cd80afe5eb26458c668a02",
+  "archiveSha256": "699aa4e3b19c40f03e5593e14b139f91e82f85f2aca5bd87a8fbb57d046aaad7",
+  "signature": "krvP2nRMPq-qeLbglkAgmrfkCDY-PTs_LUEzdyCiE4XWCOUl2MLHdFHH2xv2fv9ZoFMQ5pQuSjze8Nq418JyCw",
   "fileCount": 225,
-  "notes": "1. 全员免配腾讯云上海 COS 临时视频中转：本地 MP4 拖进画布直接支持 LiZhi / 乔楚视频参考及豆包音频 1.5 视频配声·分轨·翻配（1天自动清除，设置页支持一键测试与自定义桶）\n2. 修复云端视频卡片连线给 LiZhi 二次参考时被误判为本地 Blob 的问题"
+  "notes": "修复 MLT500（及同源 TXL 款 MLT450-T / MLT600-T）腿部升降摆臂与推杆转轴错位、以及脚端斜撑圆管/耳座向内偏穿模纵梁的问题，严格对齐 MLT450-Q 结构，免重下模型包自动生效"
 }
